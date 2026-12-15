@@ -54,6 +54,7 @@ func_00406D60,matched/func_00406D60.c,main/.text/0040xxxx,852,@ee296 @eeas -O2 -
 func_0046B930,matched/func_0046B930.c,main/.text/0046xxxx,304,,,,ours
 func_0046C590,matched/func_0046C590.c,main/.text/0046xxxx,252,,,,ours
 func_00470090,matched/func_00470090.c,game/00470090,32,,,,ours
+func_00477680,matched/func_00477680.c,main/.text/0047xxxx,64,-O2 -G8 -fopt-stack -mno-check-zero-division @divpad,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_00489278,matched/func_00489278.c,main/.text/0048xxxx,236,,,,ours
 func_00489C88,matched/func_00489C88.c,main/.text/0048xxxx,56,-O2 -G8,,,ours
 func_00489EF0,matched/func_00489EF0.c,game/00489EF0,64,,,,ours
@@ -90,20 +91,28 @@ func_L00_004EFC10,matched/func_L00_004EFC10.c,Level 00: Multiplayer Menu,276,@ee
 func_L00_004F45B0,matched/func_L00_004F45B0.c,Level 00: Multiplayer Menu,1540,@ee296 @eeas -O2 -G0 -fno-strict-aliasing,,,ours
 func_L00_004F51F8,matched/func_L00_004F51F8.c,Level 00: Multiplayer Menu,452,@ee296 @eeas -O2 -G0,,,ours
 func_L00_004F5370,matched/func_L00_004F5370.c,,,@ee296 @eeas -O2 -G0,,,ours
+func_L00_004F5A88,matched/func_L00_004F5A88.c,Level 00: Multiplayer Menu,2772,@ee296 @eeas -O2 -G0,,,ours
+func_L00_004F6008,matched/func_L00_004F6008.c,,,@ee296 @eeas -O2 -G0,,,ours
 func_L00_004F7448,matched/func_L00_004F7448.c,Level 00: Multiplayer Menu,136,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004F79A0,matched/func_L00_004F79A0.c,Level 00: Multiplayer Menu,72,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FABB0,matched/func_L00_004FABB0.c,Level 00: Multiplayer Menu,188,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FABE8,matched/func_L00_004FABE8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FADB8,matched/func_L00_004FADB8.c,Level 00: Multiplayer Menu,996,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FAF10,matched/func_L00_004FAF10.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FB1A0,matched/func_L00_004FB1A0.c,Level 00: Multiplayer Menu,656,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FB430,matched/func_L00_004FB430.c,Level 00: Multiplayer Menu,1184,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FB8D0,matched/func_L00_004FB8D0.c,Level 00: Multiplayer Menu,72,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FB940,matched/func_L00_004FB940.c,Level 00: Multiplayer Menu,228,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FB970,matched/func_L00_004FB970.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FB9C0,matched/func_L00_004FB9C0.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FBA60,matched/func_L00_004FBA60.c,Level 00: Multiplayer Menu,448,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FBEE8,matched/func_L00_004FBEE8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FD7B8,matched/func_L00_004FD7B8.c,Level 00: Multiplayer Menu,496,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FDAC8,matched/func_L00_004FDAC8.c,Level 00: Multiplayer Menu,112,@ee29,,,ours
 func_L00_004FDF18,matched/func_L00_004FDF18.c,Level 00: Multiplayer Menu,200,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FE578,matched/func_L00_004FE578.c,Level 00: Multiplayer Menu,372,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FE5E0,matched/func_L00_004FE5E0.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_004FE778,matched/func_L00_004FE778.c,Level 00: Multiplayer Menu,664,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FE7F0,matched/func_L00_004FE7F0.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FEA10,matched/func_L00_004FEA10.c,Level 00: Multiplayer Menu,1008,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FECA8,matched/func_L00_004FECA8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
@@ -124,9 +133,11 @@ func_L00_00500EB8,matched/func_L00_00500EB8.c,Level 00: Multiplayer Menu,504,@ee
 func_L00_00501060,matched/func_L00_00501060.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005021A8,matched/func_L00_005021A8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00502C08,matched/func_L00_00502C08.c,Level 00: Multiplayer Menu,752,@ee29 @eeas -O2 -G8,,,ours
+func_L00_00502EF8,matched/func_L00_00502EF8.c,Level 00: Multiplayer Menu,1020,@ee29 @eeas -O2 -G8,,,ours
 func_L00_00503AD0,matched/func_L00_00503AD0.c,Level 00: Multiplayer Menu,920,@ee29 -O2 -G8 -fno-strict-aliasing @eeas,,,ours
 func_L00_00504C30,matched/func_L00_00504C30.c,Level 00: Multiplayer Menu,912,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00505F80,matched/func_L00_00505F80.c,Level 00: Multiplayer Menu,120,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_005063D0,matched/func_L00_005063D0.c,Level 00: Multiplayer Menu,3204,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00507938,matched/func_L00_00507938.c,Level 00: Multiplayer Menu,440,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00507E18,matched/func_L00_00507E18.c,Level 00: Multiplayer Menu,108,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00507F90,matched/func_L00_00507F90.c,Level 00: Multiplayer Menu,152,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
@@ -145,16 +156,20 @@ func_L00_00514E58,matched/func_L00_00514E58.c,Level 00: Multiplayer Menu,268,@ee
 func_L00_005156F8,matched/func_L00_005156F8.c,Level 00: Multiplayer Menu,936,@ee296 @eeas -O2 -G0,,,ours
 func_L00_00515E08,matched/func_L00_00515E08.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
 func_L00_00516168,matched/func_L00_00516168.c,Level 00: Multiplayer Menu,1096,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_00516FC0,matched/func_L00_00516FC0.c,Level 00: Multiplayer Menu,316,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00519888,matched/func_L00_00519888.c,Level 00: Multiplayer Menu,96,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00519B78,matched/func_L00_00519B78.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00519D00,matched/func_L00_00519D00.c,Level 00: Multiplayer Menu,172,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0051C468,matched/func_L00_0051C468.c,Level 00: Multiplayer Menu,48,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0051C7A0,matched/func_L00_0051C7A0.c,Level 00: Multiplayer Menu,64,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0051FF60,matched/func_L00_0051FF60.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_00520C78,matched/func_L00_00520C78.c,Level 00: Multiplayer Menu,92,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00521E30,matched/func_L00_00521E30.c,Level 00: Multiplayer Menu,6308,@ee29 @eeas -O0 -G8 -fno-strict-aliasing,,,ours
 func_L00_00523C58,matched/func_L00_00523C58.c,Level 00: Multiplayer Menu,7184,@ee29 @eeas -O0 -G8 -fno-strict-aliasing,,,ours
 func_L00_00526B18,matched/func_L00_00526B18.c,Level 00: Multiplayer Menu,168,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_00527910,matched/func_L00_00527910.c,Level 00: Multiplayer Menu,1140,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00529688,matched/func_L00_00529688.c,Level 00: Multiplayer Menu,2800,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_0052B248,matched/func_L00_0052B248.c,Level 00: Multiplayer Menu,1196,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005305F8,matched/func_L00_005305F8.c,Level 00: Multiplayer Menu,28,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00535300,matched/func_L00_00535300.c,Level 00: Multiplayer Menu,568,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005355D0,matched/func_L00_005355D0.c,Level 00: Multiplayer Menu,176,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
@@ -164,17 +179,24 @@ func_L00_0053B3B0,matched/func_L00_0053B3B0.c,Level 00: Multiplayer Menu,1360,@e
 func_L00_0053BFF8,matched/func_L00_0053BFF8.c,Level 00: Multiplayer Menu,616,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0053C490,matched/func_L00_0053C490.c,Level 00: Multiplayer Menu,428,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0053C9D8,matched/func_L00_0053C9D8.c,Level 00: Multiplayer Menu,176,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_0053CA88,matched/func_L00_0053CA88.c,Level 00: Multiplayer Menu,1208,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0053CCD8,matched/func_L00_0053CCD8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
+func_L00_0053F170,matched/func_L00_0053F170.c,Level 00: Multiplayer Menu,3992,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0053F930,matched/func_L00_0053F930.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00541BE0,matched/func_L00_00541BE0.c,Level 00: Multiplayer Menu,88,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00552048,matched/func_L00_00552048.c,Level 00: Multiplayer Menu,608,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005543D8,matched/func_L00_005543D8.c,,,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00595D38,matched/func_L00_00595D38.c,Shared level code,128,,,,ours
 func_L00_00596268,matched/func_L00_00596268.c,Shared level code,140,,,,ours
+func_L00_005C0E28,matched/func_L00_005C0E28.c,Level 00: Multiplayer Menu,116,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_005CB880,matched/func_L00_005CB880.c,Shared level code,332,,,,ours
 func_L00_005E0ED0,matched/func_L00_005E0ED0.c,Shared level code,132,,,,ours
+func_L00_0060A350,matched/func_L00_0060A350.c,Shared level code,320,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2 @divpad,,,ours
+func_L00_0060D838,matched/func_L00_0060D838.c,Shared level code,528,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_L00_0060E440,matched/func_L00_0060E440.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
+func_L00_0060F3F0,matched/func_L00_0060F3F0.c,Shared level code,456,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
 func_L00_0060FEB8,matched/func_L00_0060FEB8.c,Shared level code,364,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
+func_L00_00615D50,matched/func_L00_00615D50.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_L00_00693238,matched/func_L00_00693238.c,Shared level code,120,,,,ours
 func_L00_006E8D70,matched/func_L00_006E8D70.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00708EB8,matched/func_L00_00708EB8.c,Level 00: Multiplayer Menu,184,,,,ours
@@ -182,6 +204,7 @@ func_L00_0070A530,matched/func_L00_0070A530.c,Level 00: Multiplayer Menu,188,,,,
 func_L00_0070AFF0,matched/func_L00_0070AFF0.c,Level 00: Multiplayer Menu,168,,,,ours
 func_L00_0071C498,matched/func_L00_0071C498.c,Level 00: Multiplayer Menu,472,,,,ours
 func_L00_0071CC78,matched/func_L00_0071CC78.c,Level 00: Multiplayer Menu,588,,,,ours
+func_L00_0071FD40,matched/func_L00_0071FD40.c,Level 00: Multiplayer Menu,796,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00721FD8,matched/func_L00_00721FD8.c,Level 00: Multiplayer Menu,412,-mno-split-addresses,,,ours
 func_L00_00722AF8,matched/func_L00_00722AF8.c,Level 00: Multiplayer Menu,368,,,,ours
 func_L00_00726228,matched/func_L00_00726228.c,Level 00: Multiplayer Menu,532,,,,ours
@@ -190,6 +213,7 @@ func_L00_0072BD18,matched/func_L00_0072BD18.c,Shared level code,4,-O2 -G8 -fopt-
 func_L00_0072EC88,matched/func_L00_0072EC88.c,Level 00: Multiplayer Menu,308,,,,ours
 func_L00_00734DB8,matched/func_L00_00734DB8.c,Level 00: Multiplayer Menu,92,,,,ours
 func_L00_0073B2F0,matched/func_L00_0073B2F0.c,Level 00: Multiplayer Menu,136,,,,ours
+func_L00_007515C0,matched/func_L00_007515C0.c,Level 00: Multiplayer Menu,560,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_007524B0,matched/func_L00_007524B0.c,Level 00: Multiplayer Menu,392,,,,ours
 func_L00_00752858,matched/func_L00_00752858.c,Level 00: Multiplayer Menu,120,,,,ours
 func_L00_00752CA8,matched/func_L00_00752CA8.c,Level 00: Multiplayer Menu,156,,,,ours
@@ -265,6 +289,7 @@ func_L05_003E4F38,matched/func_L05_003E4F38.c,Shared level code,368,,,,ours
 func_L05_00492038,matched/func_L05_00492038.c,Shared level code,204,,,,ours
 func_L05_004AC0B0,matched/func_L05_004AC0B0.c,Level 05: Dark Cathedral (and 25),168,,,,ours
 func_L05_004C00B8,matched/func_L05_004C00B8.c,Level 05: Dark Cathedral (and 25),120,,,,ours
+func_L05_004DC920,matched/func_L05_004DC920.c,,,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L05_004DD880,matched/func_L05_004DD880.c,Shared level code,424,,,,ours
 func_L05_004DF188,matched/func_L05_004DF188.c,Shared level code,172,,,,ours
 func_L05_004F24B0,matched/func_L05_004F24B0.c,Level 05: Dark Cathedral (and 25),104,,,,ours
@@ -294,27 +319,33 @@ func_L41_00440E00,matched/func_L41_00440E00.c,Level 41: Battledome Tower (all 22
 func_L41_00445648,matched/func_L41_00445648.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
 func_L41_00445920,matched/func_L41_00445920.c,Level 41: Battledome Tower (all 22 multiplayer maps),132,,,,ours
 func_L41_00445EE8,matched/func_L41_00445EE8.c,Level 41: Battledome Tower (all 22 multiplayer maps),192,,,,ours
-func_00136EB0,matched/needs_review/func_00136EB0.c,main/core.text/0013xxxx,192,@ee29 -O2 -G0,,,"padding-edge match, needs a build check"
-func_00138288,matched/needs_review/func_00138288.c,main/core.text/0013xxxx,196,@ee29 -O2 -G0,,,"padding-edge match, needs a build check"
-func_00138914,matched/needs_review/func_00138914.c,main/core.text/0013xxxx,192,@ee29 -O2 -G0,,,"padding-edge match, needs a build check"
-func_001392AC,matched/needs_review/func_001392AC.c,main/core.text/0013xxxx,1680,@ee29 @eeas -O2 -G0,,,"padding-edge match, needs a build check"
-func_0053FD48,matched/needs_review/func_0053FD48.c,main/.text/0053xxxx,84,-O2 -G8 -fopt-stack -mno-check-zero-division -mno-split-addresses,,,"padding-edge match, needs a build check"
-func_L00_004FEB58,matched/needs_review/func_L00_004FEB58.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_00519DC8,matched/needs_review/func_L00_00519DC8.c,Level 00: Multiplayer Menu,136,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_0051A628,matched/needs_review/func_L00_0051A628.c,Level 00: Multiplayer Menu,64,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_0051A668,matched/needs_review/func_L00_0051A668.c,Level 00: Multiplayer Menu,120,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_0051A7B8,matched/needs_review/func_L00_0051A7B8.c,Level 00: Multiplayer Menu,72,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_0051CB18,matched/needs_review/func_L00_0051CB18.c,Level 00: Multiplayer Menu,68,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_00529C50,matched/needs_review/func_L00_00529C50.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_0052DCC0,matched/needs_review/func_L00_0052DCC0.c,Level 00: Multiplayer Menu,104,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_00536958,matched/needs_review/func_L00_00536958.c,Level 00: Multiplayer Menu,64,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_00552008,matched/needs_review/func_L00_00552008.c,Level 00: Multiplayer Menu,48,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"padding-edge match, needs a build check"
-func_L00_005FEC00,matched/needs_review/func_L00_005FEC00.c,Shared level code,32,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"padding-edge match, needs a build check"
-func_L00_0060CC88,matched/needs_review/func_L00_0060CC88.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"padding-edge match, needs a build check"
-func_L00_006129C8,matched/needs_review/func_L00_006129C8.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"padding-edge match, needs a build check"
-func_L00_006140B0,matched/needs_review/func_L00_006140B0.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"padding-edge match, needs a build check"
-func_L00_006187C0,matched/needs_review/func_L00_006187C0.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"padding-edge match, needs a build check"
-func_L00_0061A5A8,matched/needs_review/func_L00_0061A5A8.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"padding-edge match, needs a build check"
+func_00136EB0,matched/needs_review/func_00136EB0.c,main/core.text/0013xxxx,192,@ee29 -O2 -G0,,,"edge-word/padding match, needs a build check"
+func_00138288,matched/needs_review/func_00138288.c,main/core.text/0013xxxx,196,@ee29 -O2 -G0,,,"edge-word/padding match, needs a build check"
+func_00138914,matched/needs_review/func_00138914.c,main/core.text/0013xxxx,192,@ee29 -O2 -G0,,,"edge-word/padding match, needs a build check"
+func_001392AC,matched/needs_review/func_001392AC.c,main/core.text/0013xxxx,1680,@ee29 @eeas -O2 -G0,,,"edge-word/padding match, needs a build check"
+func_0053FD48,matched/needs_review/func_0053FD48.c,main/.text/0053xxxx,84,-O2 -G8 -fopt-stack -mno-check-zero-division -mno-split-addresses,,,"edge-word/padding match, needs a build check"
+func_L00_004FEB58,matched/needs_review/func_L00_004FEB58.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_00508570,matched/needs_review/func_L00_00508570.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0050DCF8,matched/needs_review/func_L00_0050DCF8.c,Level 00: Multiplayer Menu,52,@ee296 @eeas -O2 -G0,,,"edge-word/padding match, needs a build check"
+func_L00_00519DC8,matched/needs_review/func_L00_00519DC8.c,Level 00: Multiplayer Menu,136,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051A628,matched/needs_review/func_L00_0051A628.c,Level 00: Multiplayer Menu,64,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051A668,matched/needs_review/func_L00_0051A668.c,Level 00: Multiplayer Menu,120,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051A7B8,matched/needs_review/func_L00_0051A7B8.c,Level 00: Multiplayer Menu,72,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051CB18,matched/needs_review/func_L00_0051CB18.c,Level 00: Multiplayer Menu,68,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051CC38,matched/needs_review/func_L00_0051CC38.c,Level 00: Multiplayer Menu,56,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0051CF10,matched/needs_review/func_L00_0051CF10.c,Level 00: Multiplayer Menu,36,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_005210AC,matched/needs_review/func_L00_005210AC.c,,,@ee29 @eeas -O0 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_00529C50,matched/needs_review/func_L00_00529C50.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_0052DCC0,matched/needs_review/func_L00_0052DCC0.c,Level 00: Multiplayer Menu,104,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_00536958,matched/needs_review/func_L00_00536958.c,Level 00: Multiplayer Menu,64,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_00552008,matched/needs_review/func_L00_00552008.c,Level 00: Multiplayer Menu,48,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,"edge-word/padding match, needs a build check"
+func_L00_005FEC00,matched/needs_review/func_L00_005FEC00.c,Shared level code,32,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"edge-word/padding match, needs a build check"
+func_L00_0060CC88,matched/needs_review/func_L00_0060CC88.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"edge-word/padding match, needs a build check"
+func_L00_006129C8,matched/needs_review/func_L00_006129C8.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"edge-word/padding match, needs a build check"
+func_L00_006140B0,matched/needs_review/func_L00_006140B0.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"edge-word/padding match, needs a build check"
+func_L00_006187C0,matched/needs_review/func_L00_006187C0.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,"edge-word/padding match, needs a build check"
+func_L00_0061A5A8,matched/needs_review/func_L00_0061A5A8.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"edge-word/padding match, needs a build check"
+func_L01_00464E80,matched/needs_review/func_L01_00464E80.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"edge-word/padding match, needs a build check"
 func_0011D6F0,matched/reserved_by_others/func_0011D6F0.c,libm/er_gamma,28,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_00127C48,matched/reserved_by_others/func_00127C48.c,main/core.text/0012xxxx,40,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_00127E70,matched/reserved_by_others/func_00127E70.c,main/core.text/0012xxxx,404,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
