@@ -44,8 +44,6 @@ func_00147B68,matched/func_00147B68.c,main/core.text/0014xxxx,48,"-O2 -G0 -Wa,-m
 func_00147D88,matched/func_00147D88.c,main/core.text/0014xxxx,84,,,,ours
 func_001488B8,matched/func_001488B8.c,main/core.text/0014xxxx,188,-O2 -G8,,,ours
 func_00149FD8,matched/func_00149FD8.c,main/core.text/0014xxxx,116,@divpad -O2 -G8,,,ours
-func_0014A1D8,matched/func_0014A1D8.c,core/0014A1D8,88,@divpad,,,ours
-func_0014CBD0,matched/func_0014CBD0.c,core/0014CBD0,208,@divpad,,,ours
 func_0014EAA0,matched/func_0014EAA0.c,main/core.text/0014xxxx,140,@divpad,,,ours
 func_001505B0,matched/func_001505B0.c,main/core.text/0015xxxx,140,@divpad,,,ours
 func_00155070,matched/func_00155070.c,main/core.text/0015xxxx,132,@ee296 @eeas -O2 -G0,,,ours
@@ -120,19 +118,15 @@ func_004692C8,matched/func_004692C8.c,main/.text/0046xxxx,488,,,,ours
 func_0046B930,matched/func_0046B930.c,main/.text/0046xxxx,304,,,,ours
 func_0046C590,matched/func_0046C590.c,main/.text/0046xxxx,252,,,,ours
 func_0046D498,matched/func_0046D498.c,main/.text/0046xxxx,240,-O2 -G8 -fopt-stack -mno-check-zero-division -IC:/Users/shaar/Documents/Dev/rac4-decomp/include -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp/include -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp/src/levels/shared,,,ours
-func_00470090,matched/func_00470090.c,game/00470090,32,,,,ours
 func_00477680,matched/func_00477680.c,main/.text/0047xxxx,64,-O2 -G8 -fopt-stack -mno-check-zero-division @divpad,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_00478C80,matched/func_00478C80.c,main/.text/0047xxxx,412,,,,ours
 func_00488C98,matched/func_00488C98.c,main/.text/0048xxxx,168,,,,ours
 func_00489278,matched/func_00489278.c,main/.text/0048xxxx,236,,,,ours
 func_00489C88,matched/func_00489C88.c,main/.text/0048xxxx,56,-O2 -G8,,,ours
-func_00489EF0,matched/func_00489EF0.c,game/00489EF0,64,,,,ours
-func_0048A2F8,matched/func_0048A2F8.c,game/0048A2F8,112,@divpad,,,ours
 func_0048ACC0,matched/func_0048ACC0.c,main/.text/0048xxxx,500,,,,ours
 func_0048AFF8,matched/func_0048AFF8.c,main/.text/0048xxxx,168,@divpad,,,ours
 func_004934F8,matched/func_004934F8.c,main/.text/0049xxxx,288,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_00498918,matched/func_00498918.c,main/.text/0049xxxx,56,,,,ours
-func_004A4BC0,matched/func_004A4BC0.c,game/004A4BC0,324,@divpad,,,ours
 func_004A9CD0,matched/func_004A9CD0.c,main/.text/004Axxxx,276,,,,ours
 func_004B9BE8,matched/func_004B9BE8.c,main/.text/004Bxxxx,524,,,,ours
 func_004BB300,matched/func_004BB300.c,main/.text/004Bxxxx,348,@divpad -ffast-math,,,ours
@@ -146,7 +140,6 @@ func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
 func_004DC200,matched/func_004DC200.c,main/.text/004Dxxxx,200,,,,ours
 func_004DF2B8,matched/func_004DF2B8.c,main/.text/004Dxxxx,432,,,,ours
-func_004E2B40,matched/func_004E2B40.c,game/004E2B40,328,@divpad,,,ours
 func_004E2C88,matched/func_004E2C88.c,main/.text/004Exxxx,148,@divpad -ffast-math,,,ours
 func_004E7450,matched/func_004E7450.c,main/.text/004Exxxx,204,,,,ours
 func_004E7708,matched/func_004E7708.c,main/.text/004Exxxx,296,,,,ours
@@ -157,9 +150,7 @@ func_004F05C0,matched/func_004F05C0.c,main/.text/004Fxxxx,60,,,,ours
 func_004F1010,matched/func_004F1010.c,main/.text/004Fxxxx,488,,,,ours
 func_004F2268,matched/func_004F2268.c,main/.text/004Fxxxx,88,,,,ours
 func_004F3B78,matched/func_004F3B78.c,main/.text/004Fxxxx,556,-O2 -G8 -Wuninitialized,,,ours
-func_004F47A0,matched/func_004F47A0.c,game/004F47A0,276,,,,ours
 func_004F4A78,matched/func_004F4A78.c,main/.text/004Fxxxx,272,,,,ours
-func_004F8610,matched/func_004F8610.c,game/004F8610,144,,,,ours
 func_004FBF90,matched/func_004FBF90.c,main/.text/004Fxxxx,64,@ee29,,,ours
 func_005019C8,matched/func_005019C8.c,main/.text/0050xxxx,216,@divpad,,,ours
 func_00501AA0,matched/func_00501AA0.c,main/.text/0050xxxx,100,@divpad,,,ours
@@ -387,7 +378,6 @@ func_L00_005C1700,matched/func_L00_005C1700.c,Level 00: Multiplayer Menu,84,,,,o
 func_L00_005C17B0,matched/func_L00_005C17B0.c,Level 00: Multiplayer Menu,88,,,,ours
 func_L00_005CB880,matched/func_L00_005CB880.c,Shared level code,332,,,,ours
 func_L00_005CF440,matched/func_L00_005CF440.c,Shared level code,176,,,,ours
-func_L00_005E0ED0,matched/func_L00_005E0ED0.c,Shared level code,132,,,,ours
 func_L00_006066F0,matched/func_L00_006066F0.c,Shared level code,36,,,,ours
 func_L00_0060A350,matched/func_L00_0060A350.c,Shared level code,320,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2 @divpad,,,ours
 func_L00_0060D838,matched/func_L00_0060D838.c,Shared level code,528,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
@@ -419,16 +409,12 @@ func_L00_00717E48,matched/func_L00_00717E48.c,Level 00: Multiplayer Menu,128,-O2
 func_L00_00719E70,matched/func_L00_00719E70.c,Level 00: Multiplayer Menu,120,,,,ours
 func_L00_0071ABD8,matched/func_L00_0071ABD8.c,Level 00: Multiplayer Menu,56,,,,ours
 func_L00_0071C498,matched/func_L00_0071C498.c,Level 00: Multiplayer Menu,472,,,,ours
-func_L00_0071CC78,matched/func_L00_0071CC78.c,Level 00: Multiplayer Menu,588,,,,ours
 func_L00_0071FD40,matched/func_L00_0071FD40.c,Level 00: Multiplayer Menu,796,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_00721FD8,matched/func_L00_00721FD8.c,Level 00: Multiplayer Menu,412,-mno-split-addresses,,,ours
 func_L00_00722AF8,matched/func_L00_00722AF8.c,Level 00: Multiplayer Menu,368,,,,ours
 func_L00_00726228,matched/func_L00_00726228.c,Level 00: Multiplayer Menu,532,,,,ours
 func_L00_00728050,matched/func_L00_00728050.c,Level 00: Multiplayer Menu,156,,,,ours
 func_L00_0072BD18,matched/func_L00_0072BD18.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0072EC88,matched/func_L00_0072EC88.c,Level 00: Multiplayer Menu,308,,,,ours
-func_L00_00734DB8,matched/func_L00_00734DB8.c,Level 00: Multiplayer Menu,92,,,,ours
-func_L00_0073B2F0,matched/func_L00_0073B2F0.c,Level 00: Multiplayer Menu,136,,,,ours
 func_L00_0073FAC8,matched/func_L00_0073FAC8.c,Level 00: Multiplayer Menu,116,,,,ours
 func_L00_00744BC8,matched/func_L00_00744BC8.c,Level 00: Multiplayer Menu,268,,,,ours
 func_L00_00746378,matched/func_L00_00746378.c,Level 00: Multiplayer Menu,128,,,,ours
@@ -437,14 +423,7 @@ func_L00_007515C0,matched/func_L00_007515C0.c,Level 00: Multiplayer Menu,560,-O2
 func_L00_007524B0,matched/func_L00_007524B0.c,Level 00: Multiplayer Menu,392,,,,ours
 func_L00_00752858,matched/func_L00_00752858.c,Level 00: Multiplayer Menu,120,,,,ours
 func_L00_00752CA8,matched/func_L00_00752CA8.c,Level 00: Multiplayer Menu,156,,,,ours
-func_L00_00752E40,matched/func_L00_00752E40.c,Level 00: Multiplayer Menu,136,,,,ours
-func_L00_007540A0,matched/func_L00_007540A0.c,Level 00: Multiplayer Menu,540,,,,ours
-func_L00_00755970,matched/func_L00_00755970.c,Level 00: Multiplayer Menu,176,,,,ours
-func_L00_00755A50,matched/func_L00_00755A50.c,Level 00: Multiplayer Menu,92,,,,ours
-func_L00_00755AD8,matched/func_L00_00755AD8.c,Level 00: Multiplayer Menu,136,,,,ours
-func_L00_00759198,matched/func_L00_00759198.c,Level 00: Multiplayer Menu,132,,,,ours
 func_L00_0075CA98,matched/func_L00_0075CA98.c,Level 00: Multiplayer Menu,416,,,,ours
-func_L00_0075FED0,matched/func_L00_0075FED0.c,Level 00: Multiplayer Menu,492,,,,ours
 func_L00_007644A8,matched/func_L00_007644A8.c,Level 00: Multiplayer Menu,136,,,,ours
 func_L00_00764E30,matched/func_L00_00764E30.c,Level 00: Multiplayer Menu,20,,,,ours
 func_L00_007671F0,matched/func_L00_007671F0.c,Level 00: Multiplayer Menu,228,,,,ours
@@ -464,65 +443,40 @@ func_L00_0077A868,matched/func_L00_0077A868.c,Level 00: Multiplayer Menu,84,,,,o
 func_L00_0077A8F8,matched/func_L00_0077A8F8.c,Level 00: Multiplayer Menu,84,,,,ours
 func_L00_0077AD38,matched/func_L00_0077AD38.c,Level 00: Multiplayer Menu,84,,,,ours
 func_L00_0077D528,matched/func_L00_0077D528.c,Level 00: Multiplayer Menu,96,@divpad,,,ours
-func_L00_0077E050,matched/func_L00_0077E050.c,Level 00: Multiplayer Menu,140,,,,ours
 func_L01_003CC2B0,matched/func_L01_003CC2B0.c,Shared level code,72,-O2 -G8 -Wuninitialized,,,ours
 func_L01_003CCFA0,matched/func_L01_003CCFA0.c,Shared level code,36,@ee29 -O2 -G8,,,ours
 func_L01_003CD2E8,matched/func_L01_003CD2E8.c,Shared level code,40,@ee29 -O2 -G8,,,ours
-func_L01_003CF4F0,matched/func_L01_003CF4F0.c,Shared level code,144,,,,ours
-func_L01_003CF898,matched/func_L01_003CF898.c,Level 01: Dreadzone Station (and 21),172,,,,ours
 func_L01_003D43C0,matched/func_L01_003D43C0.c,Shared level code,84,,,,ours
 func_L01_003D4418,matched/func_L01_003D4418.c,Shared level code,100,,,,ours
 func_L01_003D6EA0,matched/func_L01_003D6EA0.c,Shared level code,360,,,,ours
-func_L01_003EBCF0,matched/func_L01_003EBCF0.c,Shared level code,456,-ffast-math,,,ours
-func_L01_003F2E90,matched/func_L01_003F2E90.c,Shared level code,104,,,,ours
-func_L01_004116F0,matched/func_L01_004116F0.c,Shared level code,132,,,,ours
 func_L01_00416028,matched/func_L01_00416028.c,Shared level code,140,-fno-schedule-insns,,,ours
 func_L01_0041BF08,matched/func_L01_0041BF08.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L01_004231A8,matched/func_L01_004231A8.c,Shared level code,92,,,,ours
-func_L01_004265B0,matched/func_L01_004265B0.c,Shared level code,96,,,,ours
 func_L01_00426B70,matched/func_L01_00426B70.c,Shared level code,132,,,,ours
-func_L01_00426C08,matched/func_L01_00426C08.c,Shared level code,272,,,,ours
-func_L01_004281E8,matched/func_L01_004281E8.c,Shared level code,236,,,,ours
-func_L01_004414B0,matched/func_L01_004414B0.c,Shared level code,216,,,,ours
-func_L01_0044A0F0,matched/func_L01_0044A0F0.c,Shared level code,140,,,,ours
-func_L01_0044E730,matched/func_L01_0044E730.c,Shared level code,212,,,,ours
 func_L01_00453320,matched/func_L01_00453320.c,Shared level code,252,,,,ours
 func_L01_00454EE0,matched/func_L01_00454EE0.c,Level 01: Dreadzone Station (and 21),300,,,,ours
 func_L01_00456BC0,matched/func_L01_00456BC0.c,Level 01: Dreadzone Station (and 21),328,-ffast-math,,,ours
 func_L01_004570B0,matched/func_L01_004570B0.c,Shared level code,136,,,,ours
 func_L01_004571E8,matched/func_L01_004571E8.c,Shared level code,116,@ee29 -O2 -G8,,,ours
 func_L01_0045B378,matched/func_L01_0045B378.c,Shared level code,36,,,,ours
-func_L01_0045BA88,matched/func_L01_0045BA88.c,Shared level code,168,,,,ours
-func_L01_00462CC8,matched/func_L01_00462CC8.c,Level 01: Dreadzone Station (and 21),168,,,,ours
-func_L01_00463428,matched/func_L01_00463428.c,Shared level code,280,,,,ours
 func_L01_00465B98,matched/func_L01_00465B98.c,Shared level code,92,,,,ours
 func_L01_00465D20,matched/func_L01_00465D20.c,Shared level code,324,,,,ours
 func_L01_00466938,matched/func_L01_00466938.c,Shared level code,140,-fno-schedule-insns,,,ours
 func_L01_004696F0,matched/func_L01_004696F0.c,Shared level code,132,,,,ours
-func_L01_0046F848,matched/func_L01_0046F848.c,Shared level code,136,,,,ours
-func_L01_00470450,matched/func_L01_00470450.c,Shared level code,216,,,,ours
 func_L01_00475BB8,matched/func_L01_00475BB8.c,Shared level code,288,,,,ours
-func_L01_0047F050,matched/func_L01_0047F050.c,Shared level code,128,,,,ours
-func_L01_00487540,matched/func_L01_00487540.c,Shared level code,176,,,,ours
 func_L01_0048C5B0,matched/func_L01_0048C5B0.c,Shared level code,104,,,,ours
 func_L01_004907C8,matched/func_L01_004907C8.c,Shared level code,164,,,,ours
 func_L01_004908D8,matched/func_L01_004908D8.c,Shared level code,32,@ee29 -O2 -G8,,,ours
-func_L01_00491998,matched/func_L01_00491998.c,Shared level code,240,,,,ours
 func_L01_004928C8,matched/func_L01_004928C8.c,Shared level code,124,,,,ours
-func_L01_004939C0,matched/func_L01_004939C0.c,Level 01: Dreadzone Station (and 21),292,,,,ours
 func_L01_004ABC18,matched/func_L01_004ABC18.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004AED00,matched/func_L01_004AED00.c,Shared level code,116,@divpad,,,ours
 func_L01_004B3C50,matched/func_L01_004B3C50.c,Shared level code,60,-O2 -G8 -Wuninitialized,,,ours
-func_L01_004B6BA8,matched/func_L01_004B6BA8.c,Shared level code,284,,,,ours
 func_L01_004B6FB0,matched/func_L01_004B6FB0.c,Shared level code,180,-ffast-math,,,ours
-func_L01_004B7068,matched/func_L01_004B7068.c,Shared level code,104,,,,ours
-func_L01_004B9048,matched/func_L01_004B9048.c,Shared level code,140,,,,ours
 func_L01_004BABA8,matched/func_L01_004BABA8.c,Shared level code,116,@ee29 -O2 -G8,,,ours
 func_L01_004BD6E0,matched/func_L01_004BD6E0.c,Level 01: Dreadzone Station (and 21),356,,,,ours
 func_L01_004BDAE8,matched/func_L01_004BDAE8.c,Level 01: Dreadzone Station (and 21),240,,,,ours
 func_L01_004BE5A0,matched/func_L01_004BE5A0.c,Shared level code,116,@ee29 -O2 -G8,,,ours
 func_L01_004C1828,matched/func_L01_004C1828.c,Shared level code,224,-O2 -G8 -fopt-stack -mno-check-zero-division @divpad,,,ours
-func_L01_004C2178,matched/func_L01_004C2178.c,Shared level code,376,,,,ours
 func_L01_004C27A0,matched/func_L01_004C27A0.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004C3E78,matched/func_L01_004C3E78.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004C45A0,matched/func_L01_004C45A0.c,Shared level code,116,,,,ours
@@ -533,52 +487,33 @@ func_L01_004E6450,matched/func_L01_004E6450.c,Shared level code,60,-O2 -G8 -Wuni
 func_L01_004EB798,matched/func_L01_004EB798.c,Shared level code,572,,,,ours
 func_L01_004F2070,matched/func_L01_004F2070.c,Shared level code,120,-ffast-math -fno-schedule-insns2,,,ours
 func_L01_0050AE48,matched/func_L01_0050AE48.c,Level 01: Dreadzone Station (and 21),136,,,,ours
-func_L01_00515160,matched/func_L01_00515160.c,Level 01: Dreadzone Station (and 21),328,,,,ours
 func_L01_005226B0,matched/func_L01_005226B0.c,Shared level code,88,-O2 -G8 -fopt-stack -mno-check-zero-division -ffast-math,,,ours
 func_L01_005487E0,matched/func_L01_005487E0.c,Shared level code,76,,,,ours
 func_L01_0056BF28,matched/func_L01_0056BF28.c,Shared level code,52,,,,ours
-func_L01_0056C5A0,matched/func_L01_0056C5A0.c,Shared level code,288,,,,ours
 func_L01_00572AE0,matched/func_L01_00572AE0.c,Shared level code,36,@ee29 -O2 -G0,,,ours
 func_L01_00588858,matched/func_L01_00588858.c,Shared level code,240,,,,ours
-func_L01_005917F0,matched/func_L01_005917F0.c,Shared level code,336,,,,ours
 func_L01_005A0CC0,matched/func_L01_005A0CC0.c,Shared level code,52,,,,ours
 func_L01_005A4D58,matched/func_L01_005A4D58.c,Shared level code,56,@ee29 -O2 -G0 -Wuninitialized,,,ours
-func_L01_005A4EE8,matched/func_L01_005A4EE8.c,Shared level code,376,,,,ours
-func_L01_005A5060,matched/func_L01_005A5060.c,Shared level code,216,,,,ours
 func_L01_005A5928,matched/func_L01_005A5928.c,Shared level code,220,,,,ours
-func_L01_005AB2A0,matched/func_L01_005AB2A0.c,Level 01: Dreadzone Station (and 21),120,,,,ours
 func_L01_005AF470,matched/func_L01_005AF470.c,Shared level code,72,,,,ours
 func_L01_005D8120,matched/func_L01_005D8120.c,Shared level code,44,,,,ours
 func_L01_00627610,matched/func_L01_00627610.c,Shared level code,124,,,,ours
 func_L01_00627AB8,matched/func_L01_00627AB8.c,Shared level code,88,,,,ours
-func_L01_00631C70,matched/func_L01_00631C70.c,Shared level code,72,,,,ours
-func_L01_0064FD68,matched/func_L01_0064FD68.c,Shared level code,144,,,,ours
 func_L01_006AEA28,matched/func_L01_006AEA28.c,Shared level code,56,,,,ours
 func_L02_003DF9B8,matched/func_L02_003DF9B8.c,Shared level code,40,@ee29 -O2 -G8,,,ours
 func_L02_003F7288,matched/func_L02_003F7288.c,Shared level code,128,,,,ours
 func_L02_004046B8,matched/func_L02_004046B8.c,Shared level code,80,,,,ours
-func_L02_00405428,matched/func_L02_00405428.c,Shared level code,128,,,,ours
-func_L02_0047EAB8,matched/func_L02_0047EAB8.c,Level 02: Catacrom Graveyard (and 22),116,,,,ours
-func_L02_004C9610,matched/func_L02_004C9610.c,Shared level code,412,,,,ours
 func_L05_003E4100,matched/func_L05_003E4100.c,Shared level code,68,-O2 -G0 -Wuninitialized,,,ours
 func_L05_003E4F38,matched/func_L05_003E4F38.c,Shared level code,368,,,,ours
 func_L05_00467D58,matched/func_L05_00467D58.c,Shared level code,152,,,,ours
-func_L05_00492038,matched/func_L05_00492038.c,Shared level code,204,,,,ours
-func_L05_004AC0B0,matched/func_L05_004AC0B0.c,Level 05: Dark Cathedral (and 25),168,,,,ours
-func_L05_004C00B8,matched/func_L05_004C00B8.c,Level 05: Dark Cathedral (and 25),120,,,,ours
 func_L05_004DC920,matched/func_L05_004DC920.c,,,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L05_004DD880,matched/func_L05_004DD880.c,Shared level code,424,,,,ours
-func_L05_004DF188,matched/func_L05_004DF188.c,Shared level code,172,,,,ours
 func_L05_004EDC00,matched/func_L05_004EDC00.c,Shared level code,108,,,,ours
 func_L05_004EF380,matched/func_L05_004EF380.c,Level 05: Dark Cathedral (and 25),108,,,,ours
 func_L05_004F1BD0,matched/func_L05_004F1BD0.c,Level 05: Dark Cathedral (and 25),120,@ee29 -O2 -G16,,,ours
-func_L05_004F24B0,matched/func_L05_004F24B0.c,Level 05: Dark Cathedral (and 25),104,,,,ours
 func_L05_004F2770,matched/func_L05_004F2770.c,Level 05: Dark Cathedral (and 25),172,@divpad,,,ours
 func_L05_004F3198,matched/func_L05_004F3198.c,Level 05: Dark Cathedral (and 25),68,-O2 -G0 -Wuninitialized,,,ours
 func_L05_004F31E0,matched/func_L05_004F31E0.c,Level 05: Dark Cathedral (and 25),72,,,,ours
 func_L05_004F3CF8,matched/func_L05_004F3CF8.c,Level 05: Dark Cathedral (and 25),320,,,,ours
-func_L06_00401038,matched/func_L06_00401038.c,Level 06: Temple Of Shaar (and 26),112,,,,ours
-func_L06_004012F8,matched/func_L06_004012F8.c,Level 06: Temple Of Shaar (and 26),84,@divpad -ffast-math,,,ours
 func_L06_004013F0,matched/func_L06_004013F0.c,Level 06: Temple Of Shaar (and 26),112,-ffast-math,,,ours
 func_L06_004BF438,matched/func_L06_004BF438.c,Level 06: Temple Of Shaar (and 26),308,,,,ours
 func_L06_004C8650,matched/func_L06_004C8650.c,Level 06: Temple Of Shaar (and 26),276,,,,ours
@@ -586,33 +521,17 @@ func_L07_004064C8,matched/func_L07_004064C8.c,Level 07: Valix Lighthouse (and 27
 func_L08_004B8078,matched/func_L08_004B8078.c,Level 08: Mining Facility (and 28),96,,,,ours
 func_L08_004B8130,matched/func_L08_004B8130.c,Level 08: Mining Facility (and 28),96,,,,ours
 func_L08_006710E8,matched/func_L08_006710E8.c,Shared level code,304,,,,ours
-func_L10_004D5430,matched/func_L10_004D5430.c,Level 10: Torval Ruins (and 30),100,-O2,,,ours
 func_L10_004DBF08,matched/func_L10_004DBF08.c,Shared level code,44,,,,ours
 func_L11_003FEBC8,matched/func_L11_003FEBC8.c,Shared level code,124,-ffast-math,,,ours
 func_L15_004A0E30,matched/func_L15_004A0E30.c,Level 15: Control Level (and 35),56,,,,ours
 func_L15_004AD9C0,matched/func_L15_004AD9C0.c,Level 15: Control Level (and 35),344,,,,ours
-func_L15_004CC3A0,matched/func_L15_004CC3A0.c,Level 15: Control Level (and 35),96,,,,ours
-func_L15_004D68D0,matched/func_L15_004D68D0.c,Level 15: Control Level (and 35),304,,,,ours
-func_L15_004D6A00,matched/func_L15_004D6A00.c,Level 15: Control Level (and 35),212,,,,ours
-func_L15_004D6AD8,matched/func_L15_004D6AD8.c,Level 15: Control Level (and 35),204,,,,ours
 func_L15_004D6C28,matched/func_L15_004D6C28.c,Level 15: Control Level (and 35),200,,,,ours
-func_L15_004D6CF0,matched/func_L15_004D6CF0.c,Level 15: Control Level (and 35),340,,,,ours
-func_L15_004D6E48,matched/func_L15_004D6E48.c,Level 15: Control Level (and 35),244,,,,ours
-func_L15_004D6F40,matched/func_L15_004D6F40.c,Level 15: Control Level (and 35),144,,,,ours
-func_L15_004DD538,matched/func_L15_004DD538.c,Level 15: Control Level (and 35),88,,,,ours
-func_L15_004DD590,matched/func_L15_004DD590.c,Level 15: Control Level (and 35),196,,,,ours
-func_L15_004EC280,matched/func_L15_004EC280.c,Level 15: Control Level (and 35),128,,,,ours
 func_L41_003DDB08,matched/func_L41_003DDB08.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
-func_L41_0040DD68,matched/func_L41_0040DD68.c,Level 41: Battledome Tower (all 22 multiplayer maps),304,,,,ours
 func_L41_0040E150,matched/func_L41_0040E150.c,Level 41: Battledome Tower (all 22 multiplayer maps),196,,,,ours
-func_L41_0040F5C0,matched/func_L41_0040F5C0.c,Level 41: Battledome Tower (all 22 multiplayer maps),244,,,,ours
 func_L41_00417340,matched/func_L41_00417340.c,Level 41: Battledome Tower (all 22 multiplayer maps),204,,,,ours
-func_L41_00440E00,matched/func_L41_00440E00.c,Level 41: Battledome Tower (all 22 multiplayer maps),152,,,,ours
 func_L41_00443898,matched/func_L41_00443898.c,Level 41: Battledome Tower (all 22 multiplayer maps),68,-O2 -G8 -Wuninitialized,,,ours
 func_L41_00445648,matched/func_L41_00445648.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
 func_L41_00445800,matched/func_L41_00445800.c,Level 41: Battledome Tower (all 22 multiplayer maps),32,-Wuninitialized -mno-split-addresses,,,ours
-func_L41_00445920,matched/func_L41_00445920.c,Level 41: Battledome Tower (all 22 multiplayer maps),132,,,,ours
-func_L41_00445EE8,matched/func_L41_00445EE8.c,Level 41: Battledome Tower (all 22 multiplayer maps),192,,,,ours
 func_L41_00446418,matched/func_L41_00446418.c,Level 41: Battledome Tower (all 22 multiplayer maps),92,,,,ours
 func_L41_004464B8,matched/func_L41_004464B8.c,Level 41: Battledome Tower (all 22 multiplayer maps),72,-fno-cse-follow-jumps,,,ours
 func_L41_0044E690,matched/func_L41_0044E690.c,Level 41: Battledome Tower (all 22 multiplayer maps),132,-mno-split-addresses,,,ours
@@ -681,7 +600,88 @@ func_001412A8,matched/reserved_by_others/func_001412A8.c,main/core.text/0014xxxx
 func_001430D0,matched/reserved_by_others/func_001430D0.c,main/core.text/0014xxxx,448,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00146390,matched/reserved_by_others/func_00146390.c,main/core.text/0014xxxx,304,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001469F8,matched/reserved_by_others/func_001469F8.c,main/core.text/0014xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0014A1D8,matched/reserved_by_others/func_0014A1D8.c,core/0014A1D8,88,@divpad,,,reserved by another contributor (#112) or matched upstream since
+func_0014CBD0,matched/reserved_by_others/func_0014CBD0.c,core/0014CBD0,208,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_0046BEC8,matched/reserved_by_others/func_0046BEC8.c,main/.text/0046xxxx,104,,,,reserved by another contributor (#112) or matched upstream since
+func_00470090,matched/reserved_by_others/func_00470090.c,game/00470090,32,,,,reserved by another contributor (#112) or matched upstream since
+func_00489EF0,matched/reserved_by_others/func_00489EF0.c,game/00489EF0,64,,,,reserved by another contributor (#112) or matched upstream since
+func_0048A2F8,matched/reserved_by_others/func_0048A2F8.c,game/0048A2F8,112,@divpad,,,reserved by another contributor (#112) or matched upstream since
+func_004A4BC0,matched/reserved_by_others/func_004A4BC0.c,game/004A4BC0,324,@divpad,,,reserved by another contributor (#112) or matched upstream since
+func_004E2B40,matched/reserved_by_others/func_004E2B40.c,game/004E2B40,328,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_004F0600,matched/reserved_by_others/func_004F0600.c,main/.text/004Fxxxx,76,,,,reserved by another contributor (#112) or matched upstream since
 func_004F1718,matched/reserved_by_others/func_004F1718.c,main/.text/004Fxxxx,304,,,,reserved by another contributor (#112) or matched upstream since
+func_004F47A0,matched/reserved_by_others/func_004F47A0.c,game/004F47A0,276,,,,reserved by another contributor (#112) or matched upstream since
+func_004F8610,matched/reserved_by_others/func_004F8610.c,game/004F8610,144,,,,reserved by another contributor (#112) or matched upstream since
 func_004FFC80,matched/reserved_by_others/func_004FFC80.c,game/004FFC80,216,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_005E0ED0,matched/reserved_by_others/func_L00_005E0ED0.c,Shared level code,132,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0071CC78,matched/reserved_by_others/func_L00_0071CC78.c,Level 00: Multiplayer Menu,588,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00721FD8,matched/reserved_by_others/func_L00_00721FD8.c,Level 00: Multiplayer Menu,412,-mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00734DB8,matched/reserved_by_others/func_L00_00734DB8.c,Level 00: Multiplayer Menu,92,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0073B2F0,matched/reserved_by_others/func_L00_0073B2F0.c,Level 00: Multiplayer Menu,136,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00752E40,matched/reserved_by_others/func_L00_00752E40.c,Level 00: Multiplayer Menu,136,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_007540A0,matched/reserved_by_others/func_L00_007540A0.c,Level 00: Multiplayer Menu,540,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00755970,matched/reserved_by_others/func_L00_00755970.c,Level 00: Multiplayer Menu,176,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00755A50,matched/reserved_by_others/func_L00_00755A50.c,Level 00: Multiplayer Menu,92,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00755AD8,matched/reserved_by_others/func_L00_00755AD8.c,Level 00: Multiplayer Menu,136,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00759198,matched/reserved_by_others/func_L00_00759198.c,Level 00: Multiplayer Menu,132,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0075FED0,matched/reserved_by_others/func_L00_0075FED0.c,Level 00: Multiplayer Menu,492,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0077E050,matched/reserved_by_others/func_L00_0077E050.c,Level 00: Multiplayer Menu,140,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_003CF4F0,matched/reserved_by_others/func_L01_003CF4F0.c,Shared level code,144,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_003CF898,matched/reserved_by_others/func_L01_003CF898.c,Level 01: Dreadzone Station (and 21),172,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_003EBCF0,matched/reserved_by_others/func_L01_003EBCF0.c,Shared level code,456,-ffast-math,,,reserved by another contributor (#112) or matched upstream since
+func_L01_003F2E90,matched/reserved_by_others/func_L01_003F2E90.c,Shared level code,104,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004116F0,matched/reserved_by_others/func_L01_004116F0.c,Shared level code,132,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004265B0,matched/reserved_by_others/func_L01_004265B0.c,Shared level code,96,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00426C08,matched/reserved_by_others/func_L01_00426C08.c,Shared level code,272,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004281E8,matched/reserved_by_others/func_L01_004281E8.c,Shared level code,236,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004414B0,matched/reserved_by_others/func_L01_004414B0.c,Shared level code,216,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0044A0F0,matched/reserved_by_others/func_L01_0044A0F0.c,Shared level code,140,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0044E730,matched/reserved_by_others/func_L01_0044E730.c,Shared level code,212,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0045BA88,matched/reserved_by_others/func_L01_0045BA88.c,Shared level code,168,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00462CC8,matched/reserved_by_others/func_L01_00462CC8.c,Level 01: Dreadzone Station (and 21),168,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00463428,matched/reserved_by_others/func_L01_00463428.c,Shared level code,280,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0046F848,matched/reserved_by_others/func_L01_0046F848.c,Shared level code,136,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00470450,matched/reserved_by_others/func_L01_00470450.c,Shared level code,216,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0047F050,matched/reserved_by_others/func_L01_0047F050.c,Shared level code,128,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00487540,matched/reserved_by_others/func_L01_00487540.c,Shared level code,176,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00491998,matched/reserved_by_others/func_L01_00491998.c,Shared level code,240,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004939C0,matched/reserved_by_others/func_L01_004939C0.c,Level 01: Dreadzone Station (and 21),292,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004B6BA8,matched/reserved_by_others/func_L01_004B6BA8.c,Shared level code,284,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004B7068,matched/reserved_by_others/func_L01_004B7068.c,Shared level code,104,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004B9048,matched/reserved_by_others/func_L01_004B9048.c,Shared level code,140,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004C2178,matched/reserved_by_others/func_L01_004C2178.c,Shared level code,376,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00515160,matched/reserved_by_others/func_L01_00515160.c,Level 01: Dreadzone Station (and 21),328,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0056C5A0,matched/reserved_by_others/func_L01_0056C5A0.c,Shared level code,288,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_005917F0,matched/reserved_by_others/func_L01_005917F0.c,Shared level code,336,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_005A4EE8,matched/reserved_by_others/func_L01_005A4EE8.c,Shared level code,376,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_005A5060,matched/reserved_by_others/func_L01_005A5060.c,Shared level code,216,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_005AB2A0,matched/reserved_by_others/func_L01_005AB2A0.c,Level 01: Dreadzone Station (and 21),120,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00631C70,matched/reserved_by_others/func_L01_00631C70.c,Shared level code,72,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_0064FD68,matched/reserved_by_others/func_L01_0064FD68.c,Shared level code,144,,,,reserved by another contributor (#112) or matched upstream since
+func_L02_00405428,matched/reserved_by_others/func_L02_00405428.c,Shared level code,128,,,,reserved by another contributor (#112) or matched upstream since
+func_L02_0047EAB8,matched/reserved_by_others/func_L02_0047EAB8.c,Level 02: Catacrom Graveyard (and 22),116,,,,reserved by another contributor (#112) or matched upstream since
+func_L02_004C9610,matched/reserved_by_others/func_L02_004C9610.c,Shared level code,412,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_00492038,matched/reserved_by_others/func_L05_00492038.c,Shared level code,204,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_004AC0B0,matched/reserved_by_others/func_L05_004AC0B0.c,Level 05: Dark Cathedral (and 25),168,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_004C00B8,matched/reserved_by_others/func_L05_004C00B8.c,Level 05: Dark Cathedral (and 25),120,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_004DD880,matched/reserved_by_others/func_L05_004DD880.c,Shared level code,424,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_004DF188,matched/reserved_by_others/func_L05_004DF188.c,Shared level code,172,,,,reserved by another contributor (#112) or matched upstream since
+func_L05_004F24B0,matched/reserved_by_others/func_L05_004F24B0.c,Level 05: Dark Cathedral (and 25),104,,,,reserved by another contributor (#112) or matched upstream since
+func_L06_00401038,matched/reserved_by_others/func_L06_00401038.c,Level 06: Temple Of Shaar (and 26),112,,,,reserved by another contributor (#112) or matched upstream since
+func_L06_004012F8,matched/reserved_by_others/func_L06_004012F8.c,Level 06: Temple Of Shaar (and 26),84,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
+func_L10_004D5430,matched/reserved_by_others/func_L10_004D5430.c,Level 10: Torval Ruins (and 30),100,-O2,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004CC3A0,matched/reserved_by_others/func_L15_004CC3A0.c,Level 15: Control Level (and 35),96,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D68D0,matched/reserved_by_others/func_L15_004D68D0.c,Level 15: Control Level (and 35),304,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D6A00,matched/reserved_by_others/func_L15_004D6A00.c,Level 15: Control Level (and 35),212,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D6AD8,matched/reserved_by_others/func_L15_004D6AD8.c,Level 15: Control Level (and 35),204,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D6CF0,matched/reserved_by_others/func_L15_004D6CF0.c,Level 15: Control Level (and 35),340,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D6E48,matched/reserved_by_others/func_L15_004D6E48.c,Level 15: Control Level (and 35),244,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004D6F40,matched/reserved_by_others/func_L15_004D6F40.c,Level 15: Control Level (and 35),144,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004DD538,matched/reserved_by_others/func_L15_004DD538.c,Level 15: Control Level (and 35),88,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004DD590,matched/reserved_by_others/func_L15_004DD590.c,Level 15: Control Level (and 35),196,,,,reserved by another contributor (#112) or matched upstream since
+func_L15_004EC280,matched/reserved_by_others/func_L15_004EC280.c,Level 15: Control Level (and 35),128,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_0040DD68,matched/reserved_by_others/func_L41_0040DD68.c,Level 41: Battledome Tower (all 22 multiplayer maps),304,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_0040F5C0,matched/reserved_by_others/func_L41_0040F5C0.c,Level 41: Battledome Tower (all 22 multiplayer maps),244,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_00440E00,matched/reserved_by_others/func_L41_00440E00.c,Level 41: Battledome Tower (all 22 multiplayer maps),152,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_00445920,matched/reserved_by_others/func_L41_00445920.c,Level 41: Battledome Tower (all 22 multiplayer maps),132,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_00445EE8,matched/reserved_by_others/func_L41_00445EE8.c,Level 41: Battledome Tower (all 22 multiplayer maps),192,,,,reserved by another contributor (#112) or matched upstream since
