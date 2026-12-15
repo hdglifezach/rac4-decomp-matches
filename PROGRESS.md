@@ -1,25 +1,25 @@
 # Deadlocked decomp progress: OpenRAC rac4-decomp vs. the matches here
 
-Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress report (its `progress` branch) on 2026-12-14. Every function is listed in [functions.csv](functions.csv) with its status.
+Made by `decomp/tools/make_progress.py` from rac4-decomp's published progress report (its `progress` branch) on 2026-12-15. Every function is listed in [functions.csv](functions.csv) with its status.
 
 | | functions | code (bytes) | share of all code |
 |---|---:|---:|---:|
 | Matched in rac4-decomp | 11032 | 1472412 | 25.50% |
-| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 216 | 98908 | +1.71% |
-| **Together** | **11248** | **1571320** | **27.22%** |
-| Still to do | 7127 | 4201920 | 72.78% |
+| Matched here, not yet in rac4-decomp ([matched/](matched/)) | 514 | 163488 | +2.83% |
+| **Together** | **11546** | **1635900** | **28.34%** |
+| Still to do | 6829 | 4137340 | 71.66% |
 | All functions | 18375 | 5773240 | 100% |
 
-Of the 320 files in [matched/](matched/), 81 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
+Of the 618 files in [matched/](matched/), 81 have since been matched in rac4-decomp too (done there in parallel); they count as upstream above.
 
-So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 384, 500 B - 2 KB: 2105, over 8 KB: 17, under 500 B: 4621).
+So the game is **not** fully decompiled yet: about a quarter of its code is matched. Most matched functions are small; what is left is mostly large functions (sizes of the ones still to do: 2 - 8 KB: 383, 500 B - 2 KB: 2087, over 8 KB: 17, under 500 B: 4342).
 
 ## By area
 
 | area | code | matched upstream | matched here | functions still to do |
 |---|---:|---:|---:|---:|
-| level_code | 3580420 | 19.0% | 2.27% | 4092 |
-| core | 2192820 | 36.1% | 0.81% | 3035 |
+| level_code | 3580420 | 19.0% | 2.93% | 3929 |
+| core | 2192820 | 36.1% | 2.68% | 2900 |
 
 ## Biggest functions still to do
 
