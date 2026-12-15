@@ -45,6 +45,7 @@ func_00147D88,matched/func_00147D88.c,main/core.text/0014xxxx,84,,,,ours
 func_001488B8,matched/func_001488B8.c,main/core.text/0014xxxx,188,-O2 -G8,,,ours
 func_00149FD8,matched/func_00149FD8.c,main/core.text/0014xxxx,116,@divpad -O2 -G8,,,ours
 func_0014EAA0,matched/func_0014EAA0.c,main/core.text/0014xxxx,140,@divpad,,,ours
+func_0014F278,matched/func_0014F278.c,main/core.text/0014xxxx,252,@divpad,,,ours
 func_001505B0,matched/func_001505B0.c,main/core.text/0015xxxx,140,@divpad,,,ours
 func_00155070,matched/func_00155070.c,main/core.text/0015xxxx,132,@ee296 @eeas -O2 -G0,,,ours
 func_00155A98,matched/func_00155A98.c,main/core.text/0015xxxx,304,@ee29 -O2 -G0,,,ours
@@ -457,8 +458,10 @@ func_L00_0077A8F8,matched/func_L00_0077A8F8.c,Level 00: Multiplayer Menu,84,,,,o
 func_L00_0077AD38,matched/func_L00_0077AD38.c,Level 00: Multiplayer Menu,84,,,,ours
 func_L00_0077D528,matched/func_L00_0077D528.c,Level 00: Multiplayer Menu,96,@divpad,,,ours
 func_L01_003CC2B0,matched/func_L01_003CC2B0.c,Shared level code,72,-O2 -G8 -Wuninitialized,,,ours
+func_L01_003CC6D0,matched/func_L01_003CC6D0.c,Shared level code,352,-G8,,,ours
 func_L01_003CCFA0,matched/func_L01_003CCFA0.c,Shared level code,36,@ee29 -O2 -G8,,,ours
 func_L01_003CD2E8,matched/func_L01_003CD2E8.c,Shared level code,40,@ee29 -O2 -G8,,,ours
+func_L01_003CEA50,matched/func_L01_003CEA50.c,Shared level code,336,-G8,,,ours
 func_L01_003D43C0,matched/func_L01_003D43C0.c,Shared level code,84,,,,ours
 func_L01_003D4418,matched/func_L01_003D4418.c,Shared level code,100,,,,ours
 func_L01_003D5238,matched/func_L01_003D5238.c,Shared level code,136,,,,ours
@@ -479,6 +482,8 @@ func_L01_00465B98,matched/func_L01_00465B98.c,Shared level code,92,,,,ours
 func_L01_00465D20,matched/func_L01_00465D20.c,Shared level code,324,,,,ours
 func_L01_00466938,matched/func_L01_00466938.c,Shared level code,140,-fno-schedule-insns,,,ours
 func_L01_004696F0,matched/func_L01_004696F0.c,Shared level code,132,,,,ours
+func_L01_0046CF50,matched/func_L01_0046CF50.c,Shared level code,216,@divpad,,,ours
+func_L01_004737A0,matched/func_L01_004737A0.c,Shared level code,440,@divpad,,,ours
 func_L01_00475BB8,matched/func_L01_00475BB8.c,Shared level code,288,,,,ours
 func_L01_00489B98,matched/func_L01_00489B98.c,Shared level code,140,,,,ours
 func_L01_0048C5B0,matched/func_L01_0048C5B0.c,Shared level code,104,,,,ours
@@ -511,6 +516,7 @@ func_L01_005226B0,matched/func_L01_005226B0.c,Shared level code,88,-O2 -G8 -fopt
 func_L01_005487E0,matched/func_L01_005487E0.c,Shared level code,76,,,,ours
 func_L01_0056BF28,matched/func_L01_0056BF28.c,Shared level code,52,,,,ours
 func_L01_00572AE0,matched/func_L01_00572AE0.c,Shared level code,36,@ee29 -O2 -G0,,,ours
+func_L01_00573DA0,matched/func_L01_00573DA0.c,Shared level code,600,,,,ours
 func_L01_00588858,matched/func_L01_00588858.c,Shared level code,240,,,,ours
 func_L01_005A0CC0,matched/func_L01_005A0CC0.c,Shared level code,52,,,,ours
 func_L01_005A4D58,matched/func_L01_005A4D58.c,Shared level code,56,@ee29 -O2 -G0 -Wuninitialized,,,ours
@@ -523,6 +529,7 @@ func_L01_006AEA28,matched/func_L01_006AEA28.c,Shared level code,56,,,,ours
 func_L02_003DF9B8,matched/func_L02_003DF9B8.c,Shared level code,40,@ee29 -O2 -G8,,,ours
 func_L02_003F7288,matched/func_L02_003F7288.c,Shared level code,128,,,,ours
 func_L02_004046B8,matched/func_L02_004046B8.c,Shared level code,80,,,,ours
+func_L04_004864F8,matched/func_L04_004864F8.c,Level 04: Sarathos Swamp (and 24),376,,,,ours
 func_L05_003E4100,matched/func_L05_003E4100.c,Shared level code,68,-O2 -G0 -Wuninitialized,,,ours
 func_L05_003E4F38,matched/func_L05_003E4F38.c,Shared level code,368,,,,ours
 func_L05_00467D58,matched/func_L05_00467D58.c,Shared level code,152,,,,ours
@@ -542,6 +549,7 @@ func_L06_004C8650,matched/func_L06_004C8650.c,Level 06: Temple Of Shaar (and 26)
 func_L07_004064C8,matched/func_L07_004064C8.c,Level 07: Valix Lighthouse (and 27),128,,,,ours
 func_L08_004B8078,matched/func_L08_004B8078.c,Level 08: Mining Facility (and 28),96,,,,ours
 func_L08_004B8130,matched/func_L08_004B8130.c,Level 08: Mining Facility (and 28),96,,,,ours
+func_L08_004B81B8,matched/func_L08_004B81B8.c,Level 08: Mining Facility (and 28),264,@divpad,,,ours
 func_L08_006710E8,matched/func_L08_006710E8.c,Shared level code,304,,,,ours
 func_L10_004DBF08,matched/func_L10_004DBF08.c,Shared level code,44,,,,ours
 func_L11_003FEBC8,matched/func_L11_003FEBC8.c,Shared level code,124,-ffast-math,,,ours
@@ -552,6 +560,7 @@ func_L15_004D6C28,matched/func_L15_004D6C28.c,Level 15: Control Level (and 35),2
 func_L41_003DDB08,matched/func_L41_003DDB08.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
 func_L41_0040E150,matched/func_L41_0040E150.c,Level 41: Battledome Tower (all 22 multiplayer maps),196,,,,ours
 func_L41_00417340,matched/func_L41_00417340.c,Level 41: Battledome Tower (all 22 multiplayer maps),204,,,,ours
+func_L41_00440B38,matched/func_L41_00440B38.c,Level 41: Battledome Tower (all 22 multiplayer maps),280,,,,ours
 func_L41_00443898,matched/func_L41_00443898.c,Level 41: Battledome Tower (all 22 multiplayer maps),68,-O2 -G8 -Wuninitialized,,,ours
 func_L41_00445648,matched/func_L41_00445648.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
 func_L41_00445800,matched/func_L41_00445800.c,Level 41: Battledome Tower (all 22 multiplayer maps),32,-Wuninitialized -mno-split-addresses,,,ours
