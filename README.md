@@ -6,6 +6,7 @@ game's code with rac4-decomp's own toolchain, offered to the rac4-decomp / OpenR
 - `matched/` - one file per function (`func_XXXXXXXX.c` / `func_Lnn_XXXXXXXX.c` for level overlays). The first line is its
   `/* cflags: ... */` (e.g. `@ee29 @eeas -O2 -G0`, `-ffast-math`, `@divpad`); some carry a `/* NOTE */` with the UYA twin it
   was ported from.
+- `matched/needs_review/` - exact for the body, but the compare ignored padding at an edge; probably right, check with a full build.
 - `matched/reserved_by_others/` - also exact, but reserved by another contributor in rac4-decomp issue #112 (or matched
   upstream since). Kept for reference only; please let their owners decide.
 - `MANIFEST.csv` - every file with its unit, size, cflags, UYA (rac3) twin and tool needs.
