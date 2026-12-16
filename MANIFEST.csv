@@ -551,6 +551,7 @@ func_L01_0041BF08,matched/func_L01_0041BF08.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-
 func_L01_0041F700,matched/func_L01_0041F700.c,Shared level code,240,-mno-split-addresses,,,ours
 func_L01_004231A8,matched/func_L01_004231A8.c,Shared level code,92,,,,ours
 func_L01_00426B70,matched/func_L01_00426B70.c,Shared level code,132,,,,ours
+func_L01_0043B5A0,matched/func_L01_0043B5A0.c,Shared level code,920,,,,ours
 func_L01_00453320,matched/func_L01_00453320.c,Shared level code,252,,,,ours
 func_L01_00454EE0,matched/func_L01_00454EE0.c,Level 01: Dreadzone Station (and 21),300,,,,ours
 func_L01_00456BC0,matched/func_L01_00456BC0.c,Level 01: Dreadzone Station (and 21),328,-ffast-math,,,ours
