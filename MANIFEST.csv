@@ -56,6 +56,7 @@ func_001593C8,matched/func_001593C8.c,main/core.text/0015xxxx,188,,,,ours
 func_00159570,matched/func_00159570.c,main/core.text/0015xxxx,56,-O2 -G8 -mno-split-addresses,,,ours
 func_00159980,matched/func_00159980.c,main/core.text/0015xxxx,36,-O2 -G8,,,ours
 func_001599A8,matched/func_001599A8.c,main/core.text/0015xxxx,76,-O2 -G8,,,ours
+func_0015D818,matched/func_0015D818.c,main/core.text/0015xxxx,500,,,,ours
 func_001629A0,matched/func_001629A0.c,main/core.text/0016xxxx,688,-O2 -G8,,,ours
 func_003F6F00,matched/func_003F6F00.c,main/.text/003Fxxxx,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_003F9208,matched/func_003F9208.c,main/.text/003Fxxxx,216,@ee296 -Os -G0 -mno-split-addresses,,,ours
@@ -138,7 +139,9 @@ func_0049A3A8,matched/func_0049A3A8.c,main/.text/0049xxxx,56,,,,ours
 func_004A9CD0,matched/func_004A9CD0.c,main/.text/004Axxxx,276,,,,ours
 func_004AB120,matched/func_004AB120.c,main/.text/004Axxxx,72,,,,ours
 func_004B1260,matched/func_004B1260.c,main/.text/004Bxxxx,904,-O2 -G8 -mvu0-use-vf0-vf2 @divpad,,,ours
+func_004B2610,matched/func_004B2610.c,main/.text/004Bxxxx,220,,,,ours
 func_004B5FF0,matched/func_004B5FF0.c,main/.text/004Bxxxx,900,,,,ours
+func_004B8928,matched/func_004B8928.c,main/.text/004Bxxxx,184,,,,ours
 func_004B9BE8,matched/func_004B9BE8.c,main/.text/004Bxxxx,524,,,,ours
 func_004BB300,matched/func_004BB300.c,main/.text/004Bxxxx,348,@divpad -ffast-math,,,ours
 func_004BD780,matched/func_004BD780.c,main/.text/004Bxxxx,348,@divpad -ffast-math,,,ours
@@ -147,6 +150,7 @@ func_004BEEA0,matched/func_004BEEA0.c,main/.text/004Bxxxx,136,,,,ours
 func_004C4208,matched/func_004C4208.c,main/.text/004Cxxxx,648,,,,ours
 func_004C4828,matched/func_004C4828.c,main/.text/004Cxxxx,3400,,,,ours
 func_004C59A0,matched/func_004C59A0.c,main/.text/004Cxxxx,384,@divpad -ffast-math,,,ours
+func_004CA1D0,matched/func_004CA1D0.c,main/.text/004Cxxxx,996,,,,ours
 func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
 func_004D05E0,matched/func_004D05E0.c,main/.text/004Dxxxx,584,,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
@@ -211,6 +215,7 @@ func_01EEAD48,matched/func_01EEAD48.c,main/net.text/01EExxxx,476,@ee296 -Os -G0 
 func_01EEAF24,matched/func_01EEAF24.c,main/net.text/01EExxxx,492,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_01EEB110,matched/func_01EEB110.c,main/net.text/01EExxxx,160,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_01EECC40,matched/func_01EECC40.c,main/net.text/01EExxxx,72,@ee296 -Os -G0,,,ours
+func_01EED0B8,matched/func_01EED0B8.c,main/net.text/01EExxxx,436,@ee296 -O2 -G0 -mno-split-addresses,,,ours
 func_01EEDDB0,matched/func_01EEDDB0.c,main/net.text/01EExxxx,196,@ee296 -Os -G0 -falign-jumps=1 -mno-split-addresses,,,ours
 func_01EEF8F4,matched/func_01EEF8F4.c,main/net.text/01EExxxx,192,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_01EEFB78,matched/func_01EEFB78.c,main/net.text/01EExxxx,204,@ee296 -Os -G0 -mno-split-addresses,,,ours
@@ -421,6 +426,7 @@ func_L00_0060E440,matched/func_L00_0060E440.c,Shared level code,4,-O2 -G8 -fopt-
 func_L00_0060F3F0,matched/func_L00_0060F3F0.c,Shared level code,456,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
 func_L00_0060FEB8,matched/func_L00_0060FEB8.c,Shared level code,364,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
 func_L00_00615D50,matched/func_L00_00615D50.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
+func_L00_00676090,matched/func_L00_00676090.c,Shared level code,1272,,,,ours
 func_L00_0068BEE0,matched/func_L00_0068BEE0.c,Shared level code,916,,,,ours
 func_L00_0068F9B8,matched/func_L00_0068F9B8.c,Shared level code,76,,,,ours
 func_L00_00693238,matched/func_L00_00693238.c,Shared level code,120,,,,ours
@@ -459,8 +465,10 @@ func_L00_0071AFE8,matched/func_L00_0071AFE8.c,Level 00: Multiplayer Menu,992,,,,
 func_L00_0071B3C8,matched/func_L00_0071B3C8.c,Level 00: Multiplayer Menu,172,,,,ours
 func_L00_0071C498,matched/func_L00_0071C498.c,Level 00: Multiplayer Menu,472,,,,ours
 func_L00_0071C830,matched/func_L00_0071C830.c,Level 00: Multiplayer Menu,1048,,,,ours
+func_L00_0071D278,matched/func_L00_0071D278.c,Level 00: Multiplayer Menu,2708,,,,ours
 func_L00_0071F458,matched/func_L00_0071F458.c,Level 00: Multiplayer Menu,856,,,,ours
 func_L00_0071FD40,matched/func_L00_0071FD40.c,Level 00: Multiplayer Menu,796,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
+func_L00_00720720,matched/func_L00_00720720.c,Level 00: Multiplayer Menu,1976,,,,ours
 func_L00_00721C10,matched/func_L00_00721C10.c,Level 00: Multiplayer Menu,916,,,,ours
 func_L00_00722AF8,matched/func_L00_00722AF8.c,Level 00: Multiplayer Menu,368,,,,ours
 func_L00_00726228,matched/func_L00_00726228.c,Level 00: Multiplayer Menu,532,,,,ours
@@ -480,6 +488,7 @@ func_L00_00743580,matched/func_L00_00743580.c,Level 00: Multiplayer Menu,1908,-f
 func_L00_00744BC8,matched/func_L00_00744BC8.c,Level 00: Multiplayer Menu,268,,,,ours
 func_L00_00746378,matched/func_L00_00746378.c,Level 00: Multiplayer Menu,128,,,,ours
 func_L00_007484D8,matched/func_L00_007484D8.c,Level 00: Multiplayer Menu,1064,,,,ours
+func_L00_0074A5B8,matched/func_L00_0074A5B8.c,Level 00: Multiplayer Menu,1752,,,,ours
 func_L00_0074ACE8,matched/func_L00_0074ACE8.c,Level 00: Multiplayer Menu,880,,,,ours
 func_L00_0074BE68,matched/func_L00_0074BE68.c,Level 00: Multiplayer Menu,812,,,,ours
 func_L00_0074D168,matched/func_L00_0074D168.c,Level 00: Multiplayer Menu,1400,,,,ours
@@ -495,6 +504,7 @@ func_L00_00758C38,matched/func_L00_00758C38.c,Level 00: Multiplayer Menu,1376,,,
 func_L00_0075CA98,matched/func_L00_0075CA98.c,Level 00: Multiplayer Menu,416,,,,ours
 func_L00_0075F078,matched/func_L00_0075F078.c,Level 00: Multiplayer Menu,192,-mno-split-addresses,,,ours
 func_L00_007621C0,matched/func_L00_007621C0.c,Level 00: Multiplayer Menu,936,,,,ours
+func_L00_00762A48,matched/func_L00_00762A48.c,Level 00: Multiplayer Menu,1356,,,,ours
 func_L00_00763C50,matched/func_L00_00763C50.c,Level 00: Multiplayer Menu,892,,,,ours
 func_L00_00764108,matched/func_L00_00764108.c,Level 00: Multiplayer Menu,128,,,,ours
 func_L00_007644A8,matched/func_L00_007644A8.c,Level 00: Multiplayer Menu,136,,,,ours
@@ -591,6 +601,7 @@ func_L01_005226B0,matched/func_L01_005226B0.c,Shared level code,88,-O2 -G8 -fopt
 func_L01_005487E0,matched/func_L01_005487E0.c,Shared level code,76,,,,ours
 func_L01_0056BF28,matched/func_L01_0056BF28.c,Shared level code,52,,,,ours
 func_L01_0056D280,matched/func_L01_0056D280.c,Shared level code,512,,,,ours
+func_L01_0056ED38,matched/func_L01_0056ED38.c,Shared level code,216,,,,ours
 func_L01_00572AE0,matched/func_L01_00572AE0.c,Shared level code,36,@ee29 -O2 -G0,,,ours
 func_L01_00573DA0,matched/func_L01_00573DA0.c,Shared level code,600,,,,ours
 func_L01_00588858,matched/func_L01_00588858.c,Shared level code,240,,,,ours
@@ -601,6 +612,7 @@ func_L01_005AF470,matched/func_L01_005AF470.c,Shared level code,72,,,,ours
 func_L01_005D8120,matched/func_L01_005D8120.c,Shared level code,44,,,,ours
 func_L01_00627610,matched/func_L01_00627610.c,Shared level code,124,,,,ours
 func_L01_00627AB8,matched/func_L01_00627AB8.c,Shared level code,88,,,,ours
+func_L01_00677CE0,matched/func_L01_00677CE0.c,Shared level code,400,,,,ours
 func_L01_006AEA28,matched/func_L01_006AEA28.c,Shared level code,56,,,,ours
 func_L02_003DF9B8,matched/func_L02_003DF9B8.c,Shared level code,40,@ee29 -O2 -G8,,,ours
 func_L02_003F7288,matched/func_L02_003F7288.c,Shared level code,128,,,,ours
