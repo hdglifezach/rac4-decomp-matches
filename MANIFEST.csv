@@ -196,8 +196,11 @@ func_01EA9ED8,matched/func_01EA9ED8.c,main/net.text/01EAxxxx,164,@ee296 -Os -G0 
 func_01EAE980,matched/func_01EAE980.c,main/net.text/01EAxxxx,200,@ee296 -O2 -G0,,,ours
 func_01EB56A0,matched/func_01EB56A0.c,main/net.text/01EBxxxx,184,@ee296 -O2 -G0,,,ours
 func_01EBCD70,matched/func_01EBCD70.c,main/net.text/01EBxxxx,240,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
+func_01EC34D8,matched/func_01EC34D8.c,main/net.text/01ECxxxx,460,@ee32-040921 -O2 -G0,,,ours
+func_01EC38D0,matched/func_01EC38D0.c,main/net.text/01ECxxxx,1220,@ee32-040921 -O2 -G0,,,ours
 func_01EC97D0,matched/func_01EC97D0.c,main/net.text/01ECxxxx,136,@ee296 -O2 -G0 -fno-thread-jumps,,,ours
 func_01ECC498,matched/func_01ECC498.c,main/net.text/01ECxxxx,840,"@ee296 @eeas -O2 -G0 -Wa,-g",,,ours
+func_01ED1188,matched/func_01ED1188.c,main/net.text/01EDxxxx,404,@ee296 -O2 -G0,,,ours
 func_01ED5A90,matched/func_01ED5A90.c,main/net.text/01EDxxxx,144,@ee296 -O2 -G0,,,ours
 func_01ED7B80,matched/func_01ED7B80.c,main/net.text/01EDxxxx,260,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_01ED8528,matched/func_01ED8528.c,main/net.text/01EDxxxx,96,@ee296 -O2 -G0,,,ours
