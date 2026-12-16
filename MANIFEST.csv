@@ -146,6 +146,7 @@ func_004E2C88,matched/func_004E2C88.c,main/.text/004Exxxx,148,@divpad -ffast-mat
 func_004E7450,matched/func_004E7450.c,main/.text/004Exxxx,204,,,,ours
 func_004E7708,matched/func_004E7708.c,main/.text/004Exxxx,296,,,,ours
 func_004E80F8,matched/func_004E80F8.c,main/.text/004Exxxx,112,,,,ours
+func_004EE248,matched/func_004EE248.c,main/.text/004Exxxx,288,-O2 -G8,,,ours
 func_004EF430,matched/func_004EF430.c,main/.text/004Exxxx,472,,,,ours
 func_004EF608,matched/func_004EF608.c,main/.text/004Exxxx,152,,,,ours
 func_004F05C0,matched/func_004F05C0.c,main/.text/004Fxxxx,60,,,,ours
