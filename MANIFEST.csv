@@ -162,6 +162,7 @@ func_004C1640,matched/func_004C1640.c,main/.text/004Cxxxx,2136,,,,ours
 func_004C4208,matched/func_004C4208.c,main/.text/004Cxxxx,648,,,,ours
 func_004C4828,matched/func_004C4828.c,main/.text/004Cxxxx,3400,,,,ours
 func_004C59A0,matched/func_004C59A0.c,main/.text/004Cxxxx,384,@divpad -ffast-math,,,ours
+func_004C9C20,matched/func_004C9C20.c,main/.text/004Cxxxx,1216,,,,ours
 func_004CA1D0,matched/func_004CA1D0.c,main/.text/004Cxxxx,996,,,,ours
 func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
 func_004D05E0,matched/func_004D05E0.c,main/.text/004Dxxxx,584,,,,ours
