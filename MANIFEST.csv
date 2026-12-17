@@ -144,6 +144,7 @@ func_00490400,matched/func_00490400.c,main/.text/0049xxxx,1140,,,,ours
 func_004934F8,matched/func_004934F8.c,main/.text/0049xxxx,288,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_00498918,matched/func_00498918.c,main/.text/0049xxxx,56,,,,ours
 func_0049A3A8,matched/func_0049A3A8.c,main/.text/0049xxxx,56,,,,ours
+func_0049BAB0,matched/func_0049BAB0.c,main/.text/0049xxxx,1292,,,,ours
 func_004A9CD0,matched/func_004A9CD0.c,main/.text/004Axxxx,276,,,,ours
 func_004AB120,matched/func_004AB120.c,main/.text/004Axxxx,72,,,,ours
 func_004AF280,matched/func_004AF280.c,main/.text/004Axxxx,184,,,,ours
