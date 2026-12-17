@@ -106,6 +106,7 @@ func_004AF338,matched/func_004AF338.c,main/.text/004Axxxx,460,-O2 -G16 -fopt-sta
 func_004B9BE8,matched/func_004B9BE8.c,main/.text/004Bxxxx,524,,,,ours
 func_004C9C20,matched/func_004C9C20.c,main/.text/004Cxxxx,1216,,,,ours
 func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
+func_004CE660,matched/func_004CE660.c,main/.text/004Cxxxx,1104,,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
 func_004DEEF8,matched/func_004DEEF8.c,main/.text/004Dxxxx,128,-O2 -G8,,,ours
 func_004DF2B8,matched/func_004DF2B8.c,main/.text/004Dxxxx,432,,,,ours
