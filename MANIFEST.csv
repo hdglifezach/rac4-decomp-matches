@@ -18,6 +18,7 @@ func_0012E3F0,matched/func_0012E3F0.c,main/core.text/0012xxxx,112,@ee29 -O2 -G0,
 func_0012E6D0,matched/func_0012E6D0.c,main/core.text/0012xxxx,244,@ee29 -O2 -G0,,,ours
 func_0012E918,matched/func_0012E918.c,main/core.text/0012xxxx,92,@ee29 -O2 -G0,,,ours
 func_00131A08,matched/func_00131A08.c,main/core.text/0013xxxx,136,-O2 -G8,,,ours
+func_00131A90,matched/func_00131A90.c,main/core.text/0013xxxx,1008,@ee29-01 -O2 -G2,,,ours
 func_00137178,matched/func_00137178.c,main/core.text/0013xxxx,84,@ee29 @eeas -O2 -G0,,,ours
 func_00137DD0,matched/func_00137DD0.c,main/core.text/0013xxxx,480,@ee29 @eeas -O2 -G0,,,ours
 func_00138048,matched/func_00138048.c,main/core.text/0013xxxx,184,@ee29 -O2 -G0,func_0012BC98,,ours
@@ -39,6 +40,7 @@ func_00143290,matched/func_00143290.c,main/core.text/0014xxxx,1240,@ee29 @eeas -
 func_00146570,matched/func_00146570.c,main/core.text/0014xxxx,200,@ee29 -O2 -G0,,,ours
 func_001476A0,matched/func_001476A0.c,main/core.text/0014xxxx,104,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147708,matched/func_00147708.c,main/core.text/0014xxxx,48,"-O2 -G0 -Wa,-mcpu=r5900",func_00120580,yes,ours
+func_00147810,matched/func_00147810.c,main/core.text/0014xxxx,212,-G0 -fno-opt-stack,,,ours
 func_00147B00,matched/func_00147B00.c,main/core.text/0014xxxx,100,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147B68,matched/func_00147B68.c,main/core.text/0014xxxx,48,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147D88,matched/func_00147D88.c,main/core.text/0014xxxx,84,,,,ours
@@ -63,6 +65,7 @@ func_003F9208,matched/func_003F9208.c,main/.text/003Fxxxx,216,@ee296 -Os -G0 -mn
 func_003FE5F0,matched/func_003FE5F0.c,main/.text/003Fxxxx,204,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_003FE6F0,matched/func_003FE6F0.c,main/.text/003Fxxxx,148,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_003FE818,matched/func_003FE818.c,main/.text/003Fxxxx,152,@ee296 -O2 -G0,,,ours
+func_003FE980,matched/func_003FE980.c,main/.text/003Fxxxx,104,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_003FEB00,matched/func_003FEB00.c,main/.text/003Fxxxx,180,@ee296 -O2 -G0,,,ours
 func_003FF720,matched/func_003FF720.c,main/.text/003Fxxxx,104,@ee296 -O2 -G0,,,ours
 func_00406D60,matched/func_00406D60.c,main/.text/0040xxxx,852,@ee296 @eeas -O2 -G0,,,ours
@@ -80,12 +83,15 @@ func_00412620,matched/func_00412620.c,main/.text/0041xxxx,320,@ee296 -O2 -G0 -fn
 func_00416D80,matched/func_00416D80.c,main/.text/0041xxxx,316,,,,ours
 func_00416F60,matched/func_00416F60.c,main/.text/0041xxxx,40,,,,ours
 func_0041D860,matched/func_0041D860.c,main/.text/0041xxxx,232,,,,ours
+func_00424490,matched/func_00424490.c,main/.text/0042xxxx,228,,,,ours
 func_0042B7D8,matched/func_0042B7D8.c,main/.text/0042xxxx,384,,,,ours
 func_00430DF0,matched/func_00430DF0.c,main/.text/0043xxxx,144,,,,ours
 func_004394A8,matched/func_004394A8.c,main/.text/0043xxxx,208,,,,ours
 func_004396F0,matched/func_004396F0.c,main/.text/0043xxxx,236,,,,ours
+func_0043A118,matched/func_0043A118.c,main/.text/0043xxxx,196,@divpad,,,ours
 func_0043A760,matched/func_0043A760.c,main/.text/0043xxxx,184,@divpad -ffast-math,,,ours
 func_0043A9D0,matched/func_0043A9D0.c,main/.text/0043xxxx,812,,,,ours
+func_0043C790,matched/func_0043C790.c,main/.text/0043xxxx,168,-O2 -G8,,,ours
 func_0043D360,matched/func_0043D360.c,main/.text/0043xxxx,348,,,,ours
 func_004469E8,matched/func_004469E8.c,main/.text/0044xxxx,104,,,,ours
 func_00446A70,matched/func_00446A70.c,main/.text/0044xxxx,248,,,,ours
@@ -95,6 +101,7 @@ func_00449448,matched/func_00449448.c,main/.text/0044xxxx,160,,,,ours
 func_0044A238,matched/func_0044A238.c,main/.text/0044xxxx,460,,,,ours
 func_0044A5C8,matched/func_0044A5C8.c,main/.text/0044xxxx,516,,,,ours
 func_0044A7D0,matched/func_0044A7D0.c,main/.text/0044xxxx,640,,,,ours
+func_0044B080,matched/func_0044B080.c,main/.text/0044xxxx,136,-O2 -G8,,,ours
 func_0044B278,matched/func_0044B278.c,main/.text/0044xxxx,1032,,,,ours
 func_0044CFE8,matched/func_0044CFE8.c,main/.text/0044xxxx,356,,,,ours
 func_0044D150,matched/func_0044D150.c,main/.text/0044xxxx,84,-G0 -mno-split-addresses,,,ours
@@ -139,6 +146,8 @@ func_00498918,matched/func_00498918.c,main/.text/0049xxxx,56,,,,ours
 func_0049A3A8,matched/func_0049A3A8.c,main/.text/0049xxxx,56,,,,ours
 func_004A9CD0,matched/func_004A9CD0.c,main/.text/004Axxxx,276,,,,ours
 func_004AB120,matched/func_004AB120.c,main/.text/004Axxxx,72,,,,ours
+func_004AF280,matched/func_004AF280.c,main/.text/004Axxxx,184,,,,ours
+func_004AF338,matched/func_004AF338.c,main/.text/004Axxxx,460,-O2 -G16 -fopt-stack -mno-check-zero-division -ffunction-sections,,,ours
 func_004B1260,matched/func_004B1260.c,main/.text/004Bxxxx,904,-O2 -G8 -mvu0-use-vf0-vf2 @divpad,,,ours
 func_004B2610,matched/func_004B2610.c,main/.text/004Bxxxx,220,,,,ours
 func_004B5FF0,matched/func_004B5FF0.c,main/.text/004Bxxxx,900,,,,ours
@@ -159,6 +168,7 @@ func_004D05E0,matched/func_004D05E0.c,main/.text/004Dxxxx,584,,,,ours
 func_004D3EF8,matched/func_004D3EF8.c,main/.text/004Dxxxx,1072,,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
 func_004DC200,matched/func_004DC200.c,main/.text/004Dxxxx,200,,,,ours
+func_004DEEF8,matched/func_004DEEF8.c,main/.text/004Dxxxx,128,-O2 -G8,,,ours
 func_004DF2B8,matched/func_004DF2B8.c,main/.text/004Dxxxx,432,,,,ours
 func_004E25E8,matched/func_004E25E8.c,main/.text/004Exxxx,772,,,,ours
 func_004E2C88,matched/func_004E2C88.c,main/.text/004Exxxx,148,@divpad -ffast-math,,,ours
@@ -266,6 +276,7 @@ func_L00_004F79A0,matched/func_L00_004F79A0.c,Level 00: Multiplayer Menu,72,@ee2
 func_L00_004F7AC0,matched/func_L00_004F7AC0.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
 func_L00_004F7C28,matched/func_L00_004F7C28.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
 func_L00_004F7ED8,matched/func_L00_004F7ED8.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
+func_L00_004F93B8,matched/func_L00_004F93B8.c,Level 00: Multiplayer Menu,160,@ee296 @eeas -O2 -G0,,,ours
 func_L00_004FABB0,matched/func_L00_004FABB0.c,Level 00: Multiplayer Menu,188,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FABE8,matched/func_L00_004FABE8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FADB8,matched/func_L00_004FADB8.c,Level 00: Multiplayer Menu,996,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
@@ -460,6 +471,7 @@ func_L00_007093C0,matched/func_L00_007093C0.c,Level 00: Multiplayer Menu,276,,,,
 func_L00_007099C8,matched/func_L00_007099C8.c,Level 00: Multiplayer Menu,36,-Wuninitialized,,,ours
 func_L00_00709A20,matched/func_L00_00709A20.c,Level 00: Multiplayer Menu,48,,,,ours
 func_L00_0070A530,matched/func_L00_0070A530.c,Level 00: Multiplayer Menu,188,,,,ours
+func_L00_0070ADF0,matched/func_L00_0070ADF0.c,Level 00: Multiplayer Menu,224,-O2 -G8,,,ours
 func_L00_0070AFF0,matched/func_L00_0070AFF0.c,Level 00: Multiplayer Menu,168,,,,ours
 func_L00_0070B310,matched/func_L00_0070B310.c,Level 00: Multiplayer Menu,80,,,,ours
 func_L00_0070CB48,matched/func_L00_0070CB48.c,Level 00: Multiplayer Menu,240,,,,ours
@@ -480,7 +492,9 @@ func_L00_0071B3C8,matched/func_L00_0071B3C8.c,Level 00: Multiplayer Menu,172,,,,
 func_L00_0071C498,matched/func_L00_0071C498.c,Level 00: Multiplayer Menu,472,,,,ours
 func_L00_0071C830,matched/func_L00_0071C830.c,Level 00: Multiplayer Menu,1048,,,,ours
 func_L00_0071D278,matched/func_L00_0071D278.c,Level 00: Multiplayer Menu,2708,,,,ours
+func_L00_0071EF40,matched/func_L00_0071EF40.c,Level 00: Multiplayer Menu,1252,-O2 -G8,,,ours
 func_L00_0071F458,matched/func_L00_0071F458.c,Level 00: Multiplayer Menu,856,,,,ours
+func_L00_0071F7E0,matched/func_L00_0071F7E0.c,Level 00: Multiplayer Menu,1272,-O2 -G8,,,ours
 func_L00_0071FD40,matched/func_L00_0071FD40.c,Level 00: Multiplayer Menu,796,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00720720,matched/func_L00_00720720.c,Level 00: Multiplayer Menu,1976,,,,ours
 func_L00_00721C10,matched/func_L00_00721C10.c,Level 00: Multiplayer Menu,916,,,,ours
@@ -488,6 +502,7 @@ func_L00_00722AF8,matched/func_L00_00722AF8.c,Level 00: Multiplayer Menu,368,,,,
 func_L00_00726228,matched/func_L00_00726228.c,Level 00: Multiplayer Menu,532,,,,ours
 func_L00_00726490,matched/func_L00_00726490.c,Level 00: Multiplayer Menu,988,,,,ours
 func_L00_00728050,matched/func_L00_00728050.c,Level 00: Multiplayer Menu,156,,,,ours
+func_L00_00729830,matched/func_L00_00729830.c,Level 00: Multiplayer Menu,832,-O2 -G8,,,ours
 func_L00_0072BD18,matched/func_L00_0072BD18.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0072EC88,matched/func_L00_0072EC88.c,Level 00: Multiplayer Menu,308,,,,ours
 func_L00_00730510,matched/func_L00_00730510.c,Level 00: Multiplayer Menu,72,-Wuninitialized,,,ours
@@ -500,6 +515,7 @@ func_L00_00741800,matched/func_L00_00741800.c,Level 00: Multiplayer Menu,192,,,,
 func_L00_00742F30,matched/func_L00_00742F30.c,Level 00: Multiplayer Menu,1564,,,,ours
 func_L00_00743580,matched/func_L00_00743580.c,Level 00: Multiplayer Menu,1908,-fno-gcse,,,ours
 func_L00_00744BC8,matched/func_L00_00744BC8.c,Level 00: Multiplayer Menu,268,,,,ours
+func_L00_00744CE0,matched/func_L00_00744CE0.c,Level 00: Multiplayer Menu,1612,-O2 -G8,,,ours
 func_L00_00746378,matched/func_L00_00746378.c,Level 00: Multiplayer Menu,128,,,,ours
 func_L00_007484D8,matched/func_L00_007484D8.c,Level 00: Multiplayer Menu,1064,,,,ours
 func_L00_0074A5B8,matched/func_L00_0074A5B8.c,Level 00: Multiplayer Menu,1752,,,,ours
@@ -507,6 +523,7 @@ func_L00_0074ACE8,matched/func_L00_0074ACE8.c,Level 00: Multiplayer Menu,880,,,,
 func_L00_0074BE68,matched/func_L00_0074BE68.c,Level 00: Multiplayer Menu,812,,,,ours
 func_L00_0074D168,matched/func_L00_0074D168.c,Level 00: Multiplayer Menu,1400,,,,ours
 func_L00_0074EA40,matched/func_L00_0074EA40.c,Level 00: Multiplayer Menu,416,,,,ours
+func_L00_0074EBE0,matched/func_L00_0074EBE0.c,Level 00: Multiplayer Menu,2228,-O2 -G8,,,ours
 func_L00_007515C0,matched/func_L00_007515C0.c,Level 00: Multiplayer Menu,560,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00751C28,matched/func_L00_00751C28.c,Level 00: Multiplayer Menu,2144,,,,ours
 func_L00_007524B0,matched/func_L00_007524B0.c,Level 00: Multiplayer Menu,392,,,,ours
@@ -564,6 +581,7 @@ func_L01_004231A8,matched/func_L01_004231A8.c,Shared level code,92,,,,ours
 func_L01_00426B70,matched/func_L01_00426B70.c,Shared level code,132,,,,ours
 func_L01_0043A0B8,matched/func_L01_0043A0B8.c,Shared level code,804,,,,ours
 func_L01_0043B5A0,matched/func_L01_0043B5A0.c,Shared level code,920,,,,ours
+func_L01_00449D80,matched/func_L01_00449D80.c,Shared level code,168,-fno-schedule-insns -fno-schedule-insns2,,,ours
 func_L01_00453320,matched/func_L01_00453320.c,Shared level code,252,,,,ours
 func_L01_00454EE0,matched/func_L01_00454EE0.c,Level 01: Dreadzone Station (and 21),300,,,,ours
 func_L01_00456BC0,matched/func_L01_00456BC0.c,Level 01: Dreadzone Station (and 21),328,-ffast-math,,,ours
@@ -586,6 +604,7 @@ func_L01_004908D8,matched/func_L01_004908D8.c,Shared level code,32,@ee29 -O2 -G8
 func_L01_00491C18,matched/func_L01_00491C18.c,Shared level code,156,,,,ours
 func_L01_004928C8,matched/func_L01_004928C8.c,Shared level code,124,,,,ours
 func_L01_00494A80,matched/func_L01_00494A80.c,Shared level code,648,,,,ours
+func_L01_004A4DF0,matched/func_L01_004A4DF0.c,Shared level code,940,,,,ours
 func_L01_004A7DA0,matched/func_L01_004A7DA0.c,Shared level code,592,,,,ours
 func_L01_004AB278,matched/func_L01_004AB278.c,Shared level code,232,-mno-split-addresses,,,ours
 func_L01_004ABC18,matched/func_L01_004ABC18.c,Shared level code,120,@ee29 -O2 -G16,,,ours
@@ -598,8 +617,10 @@ func_L01_004BABA8,matched/func_L01_004BABA8.c,Shared level code,116,@ee29 -O2 -G
 func_L01_004BD6E0,matched/func_L01_004BD6E0.c,Level 01: Dreadzone Station (and 21),356,,,,ours
 func_L01_004BDAE8,matched/func_L01_004BDAE8.c,Level 01: Dreadzone Station (and 21),240,,,,ours
 func_L01_004BE5A0,matched/func_L01_004BE5A0.c,Shared level code,116,@ee29 -O2 -G8,,,ours
+func_L01_004C0500,matched/func_L01_004C0500.c,Shared level code,820,,,,ours
 func_L01_004C1828,matched/func_L01_004C1828.c,Shared level code,224,-O2 -G8 -fopt-stack -mno-check-zero-division @divpad,,,ours
 func_L01_004C27A0,matched/func_L01_004C27A0.c,Shared level code,120,@ee29 -O2 -G16,,,ours
+func_L01_004C2ED8,matched/func_L01_004C2ED8.c,Shared level code,932,,,,ours
 func_L01_004C3E78,matched/func_L01_004C3E78.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004C45A0,matched/func_L01_004C45A0.c,Shared level code,116,,,,ours
 func_L01_004C66F8,matched/func_L01_004C66F8.c,Shared level code,120,@ee29 -O2 -G16,,,ours
@@ -670,6 +691,7 @@ func_L06_004BF438,matched/func_L06_004BF438.c,Level 06: Temple Of Shaar (and 26)
 func_L06_004C8248,matched/func_L06_004C8248.c,Shared level code,160,,,,ours
 func_L06_004C8650,matched/func_L06_004C8650.c,Level 06: Temple Of Shaar (and 26),276,,,,ours
 func_L07_004064C8,matched/func_L07_004064C8.c,Level 07: Valix Lighthouse (and 27),128,,,,ours
+func_L07_0049A860,matched/func_L07_0049A860.c,Level 07: Valix Lighthouse (and 27),472,-O2 -G8,,,ours
 func_L08_004B8078,matched/func_L08_004B8078.c,Level 08: Mining Facility (and 28),96,,,,ours
 func_L08_004B8130,matched/func_L08_004B8130.c,Level 08: Mining Facility (and 28),96,,,,ours
 func_L08_004B81B8,matched/func_L08_004B81B8.c,Level 08: Mining Facility (and 28),264,@divpad,,,ours
@@ -681,8 +703,10 @@ func_L15_004A0E30,matched/func_L15_004A0E30.c,Level 15: Control Level (and 35),5
 func_L15_004AD9C0,matched/func_L15_004AD9C0.c,Level 15: Control Level (and 35),344,,,,ours
 func_L15_004D6BA8,matched/func_L15_004D6BA8.c,Level 15: Control Level (and 35),124,-O2 -G8 -Wuninitialized,,,ours
 func_L15_004D6C28,matched/func_L15_004D6C28.c,Level 15: Control Level (and 35),200,,,,ours
+func_L41_003BC1F0,matched/func_L41_003BC1F0.c,Level 41: Battledome Tower (all 22 multiplayer maps),176,-O2 -G8,,,ours
 func_L41_003DDB08,matched/func_L41_003DDB08.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
 func_L41_0040E150,matched/func_L41_0040E150.c,Level 41: Battledome Tower (all 22 multiplayer maps),196,,,,ours
+func_L41_0040ED70,matched/func_L41_0040ED70.c,Level 41: Battledome Tower (all 22 multiplayer maps),112,-G16,,,ours
 func_L41_00417340,matched/func_L41_00417340.c,Level 41: Battledome Tower (all 22 multiplayer maps),204,,,,ours
 func_L41_00440B38,matched/func_L41_00440B38.c,Level 41: Battledome Tower (all 22 multiplayer maps),280,,,,ours
 func_L41_00443898,matched/func_L41_00443898.c,Level 41: Battledome Tower (all 22 multiplayer maps),68,-O2 -G8 -Wuninitialized,,,ours
