@@ -17,7 +17,6 @@ func_0012E3F0,matched/func_0012E3F0.c,main/core.text/0012xxxx,112,@ee29 -O2 -G0,
 func_0012E6D0,matched/func_0012E6D0.c,main/core.text/0012xxxx,244,@ee29 -O2 -G0,,,ours
 func_0012E918,matched/func_0012E918.c,main/core.text/0012xxxx,92,@ee29 -O2 -G0,,,ours
 func_00131A08,matched/func_00131A08.c,main/core.text/0013xxxx,136,-O2 -G8,,,ours
-func_00131A90,matched/func_00131A90.c,main/core.text/0013xxxx,1008,@ee29-01 -O2 -G2,,,ours
 func_00137178,matched/func_00137178.c,main/core.text/0013xxxx,84,@ee29 @eeas -O2 -G0,,,ours
 func_00137DD0,matched/func_00137DD0.c,main/core.text/0013xxxx,480,@ee29 @eeas -O2 -G0,,,ours
 func_00138048,matched/func_00138048.c,main/core.text/0013xxxx,184,@ee29 -O2 -G0,func_0012BC98,,ours
@@ -39,7 +38,6 @@ func_00143290,matched/func_00143290.c,main/core.text/0014xxxx,1240,@ee29 @eeas -
 func_00146570,matched/func_00146570.c,main/core.text/0014xxxx,200,@ee29 -O2 -G0,,,ours
 func_001476A0,matched/func_001476A0.c,main/core.text/0014xxxx,104,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147708,matched/func_00147708.c,main/core.text/0014xxxx,48,"-O2 -G0 -Wa,-mcpu=r5900",func_00120580,yes,ours
-func_00147810,matched/func_00147810.c,main/core.text/0014xxxx,212,-G0 -fno-opt-stack,,,ours
 func_00147B00,matched/func_00147B00.c,main/core.text/0014xxxx,100,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147B68,matched/func_00147B68.c,main/core.text/0014xxxx,48,"-O2 -G0 -Wa,-mcpu=r5900",,yes,ours
 func_00147D88,matched/func_00147D88.c,main/core.text/0014xxxx,84,,,,ours
@@ -58,7 +56,6 @@ func_003F9208,matched/func_003F9208.c,main/.text/003Fxxxx,216,@ee296 -Os -G0 -mn
 func_003FE5F0,matched/func_003FE5F0.c,main/.text/003Fxxxx,204,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_003FE6F0,matched/func_003FE6F0.c,main/.text/003Fxxxx,148,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_003FE818,matched/func_003FE818.c,main/.text/003Fxxxx,152,@ee296 -O2 -G0,,,ours
-func_003FE980,matched/func_003FE980.c,main/.text/003Fxxxx,104,@ee296 -Os -G0 -mno-split-addresses,,,ours
 func_003FEB00,matched/func_003FEB00.c,main/.text/003Fxxxx,180,@ee296 -O2 -G0,,,ours
 func_003FF720,matched/func_003FF720.c,main/.text/003Fxxxx,104,@ee296 -O2 -G0,,,ours
 func_00406D60,matched/func_00406D60.c,main/.text/0040xxxx,852,@ee296 @eeas -O2 -G0,,,ours
@@ -75,18 +72,9 @@ func_00412478,matched/func_00412478.c,main/.text/0041xxxx,420,@ee296 -O2 -G0 -fn
 func_00412620,matched/func_00412620.c,main/.text/0041xxxx,320,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_00416D80,matched/func_00416D80.c,main/.text/0041xxxx,316,,,,ours
 func_00416F60,matched/func_00416F60.c,main/.text/0041xxxx,40,,,,ours
-func_00424490,matched/func_00424490.c,main/.text/0042xxxx,228,,,,ours
 func_004394A8,matched/func_004394A8.c,main/.text/0043xxxx,208,,,,ours
 func_004396F0,matched/func_004396F0.c,main/.text/0043xxxx,236,,,,ours
-func_0043A118,matched/func_0043A118.c,main/.text/0043xxxx,196,@divpad,,,ours
 func_0043A9D0,matched/func_0043A9D0.c,main/.text/0043xxxx,812,,,,ours
-func_0043C790,matched/func_0043C790.c,main/.text/0043xxxx,168,-O2 -G8,,,ours
-func_0044B080,matched/func_0044B080.c,main/.text/0044xxxx,136,-O2 -G8,,,ours
-func_0044CFE8,matched/func_0044CFE8.c,main/.text/0044xxxx,356,,,,ours
-func_004586F8,matched/func_004586F8.c,main/.text/0045xxxx,468,-fno-sched-spec -fno-strength-reduce,,,ours
-func_0045DC60,matched/func_0045DC60.c,main/.text/0045xxxx,412,,,,ours
-func_0045E250,matched/func_0045E250.c,main/.text/0045xxxx,268,,,,ours
-func_00462910,matched/func_00462910.c,main/.text/0046xxxx,356,,,,ours
 func_00465450,matched/func_00465450.c,main/.text/0046xxxx,220,,,,ours
 func_00468D90,matched/func_00468D90.c,main/.text/0046xxxx,196,,,,ours
 func_0046D498,matched/func_0046D498.c,main/.text/0046xxxx,240,-O2 -G8 -fopt-stack -mno-check-zero-division -IC:/Users/shaar/Documents/Dev/rac4-decomp/include -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp/include -IC:/Users/shaar/Documents/Dev/rac4-decomp/tools/ext/rac3-decomp/src/levels/shared,,,ours
@@ -102,13 +90,11 @@ func_00498918,matched/func_00498918.c,main/.text/0049xxxx,56,,,,ours
 func_0049BAB0,matched/func_0049BAB0.c,main/.text/0049xxxx,1292,,,,ours
 func_004A9CD0,matched/func_004A9CD0.c,main/.text/004Axxxx,276,,,,ours
 func_004AF280,matched/func_004AF280.c,main/.text/004Axxxx,184,,,,ours
-func_004AF338,matched/func_004AF338.c,main/.text/004Axxxx,460,-O2 -G16 -fopt-stack -mno-check-zero-division -ffunction-sections,,,ours
 func_004B9BE8,matched/func_004B9BE8.c,main/.text/004Bxxxx,524,,,,ours
 func_004C9C20,matched/func_004C9C20.c,main/.text/004Cxxxx,1216,,,,ours
 func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
 func_004CE660,matched/func_004CE660.c,main/.text/004Cxxxx,1104,,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
-func_004DEEF8,matched/func_004DEEF8.c,main/.text/004Dxxxx,128,-O2 -G8,,,ours
 func_004DF2B8,matched/func_004DF2B8.c,main/.text/004Dxxxx,432,,,,ours
 func_004E7450,matched/func_004E7450.c,main/.text/004Exxxx,204,,,,ours
 func_004E7708,matched/func_004E7708.c,main/.text/004Exxxx,296,,,,ours
@@ -185,8 +171,6 @@ func_L00_004F5A88,matched/func_L00_004F5A88.c,Level 00: Multiplayer Menu,2772,@e
 func_L00_004F6008,matched/func_L00_004F6008.c,,,@ee296 @eeas -O2 -G0,,,ours
 func_L00_004F7AC0,matched/func_L00_004F7AC0.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
 func_L00_004F7C28,matched/func_L00_004F7C28.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
-func_L00_004F7ED8,matched/func_L00_004F7ED8.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,ours
-func_L00_004F93B8,matched/func_L00_004F93B8.c,Level 00: Multiplayer Menu,160,@ee296 @eeas -O2 -G0,,,ours
 func_L00_004FABB0,matched/func_L00_004FABB0.c,Level 00: Multiplayer Menu,188,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FABE8,matched/func_L00_004FABE8.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_004FADB8,matched/func_L00_004FADB8.c,Level 00: Multiplayer Menu,996,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
@@ -218,7 +202,6 @@ func_L00_00507E18,matched/func_L00_00507E18.c,Level 00: Multiplayer Menu,108,@ee
 func_L00_00508338,matched/func_L00_00508338.c,Level 00: Multiplayer Menu,128,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00508528,matched/func_L00_00508528.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_0050D430,matched/func_L00_0050D430.c,Level 00: Multiplayer Menu,236,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
-func_L00_0050D7A0,matched/func_L00_0050D7A0.c,Level 00: Multiplayer Menu,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_L00_0050DAA0,matched/func_L00_0050DAA0.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,ours
 func_L00_0050DC58,matched/func_L00_0050DC58.c,Level 00: Multiplayer Menu,140,@ee296 -O2 -G0,,,ours
 func_L00_0050DD30,matched/func_L00_0050DD30.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,ours
@@ -245,7 +228,6 @@ func_L00_00533830,matched/func_L00_00533830.c,Level 00: Multiplayer Menu,216,@ee
 func_L00_00533908,matched/func_L00_00533908.c,Level 00: Multiplayer Menu,160,@ee296 -O2 -G0,,,ours
 func_L00_005339A8,matched/func_L00_005339A8.c,Level 00: Multiplayer Menu,160,@ee296 -O2 -G0,,,ours
 func_L00_00533A48,matched/func_L00_00533A48.c,Level 00: Multiplayer Menu,172,@ee296 -O2 -G0,,,ours
-func_L00_00533E40,matched/func_L00_00533E40.c,Level 00: Multiplayer Menu,276,@ee296 -O2 -G0,,,ours
 func_L00_00533F58,matched/func_L00_00533F58.c,Level 00: Multiplayer Menu,216,@ee296 -O2 -G0,,,ours
 func_L00_00534030,matched/func_L00_00534030.c,Level 00: Multiplayer Menu,160,@ee296 -O2 -G0,,,ours
 func_L00_005340D0,matched/func_L00_005340D0.c,Level 00: Multiplayer Menu,160,@ee296 -O2 -G0,,,ours
@@ -262,10 +244,8 @@ func_L00_0053F930,matched/func_L00_0053F930.c,,,@ee29 @eeas -O2 -G8 -fno-strict-
 func_L00_005484A0,matched/func_L00_005484A0.c,Level 00: Multiplayer Menu,68,@ee296 -O2 -G0,,,ours
 func_L00_00551E10,matched/func_L00_00551E10.c,Shared level code,8,-O2 -G8,,,ours
 func_L00_005543D8,matched/func_L00_005543D8.c,,,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_00558E18,matched/func_L00_00558E18.c,Level 00: Multiplayer Menu,400,"@ee296 -O2 -G0 -Wa,-G0 -fno-gcse",,,ours
 func_L00_005598D0,matched/func_L00_005598D0.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,ours
 func_L00_0055A270,matched/func_L00_0055A270.c,Level 00: Multiplayer Menu,236,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
-func_L00_0055A5E0,matched/func_L00_0055A5E0.c,Level 00: Multiplayer Menu,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,ours
 func_L00_0055A8E8,matched/func_L00_0055A8E8.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,ours
 func_L00_005898E8,matched/func_L00_005898E8.c,Shared level code,1600,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_005CF440,matched/func_L00_005CF440.c,Shared level code,176,,,,ours
@@ -282,28 +262,18 @@ func_L00_006D1088,matched/func_L00_006D1088.c,Shared level code,84,-mno-split-ad
 func_L00_006E8D70,matched/func_L00_006E8D70.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_006FFE18,matched/func_L00_006FFE18.c,Shared level code,56,,,,ours
 func_L00_006FFE50,matched/func_L00_006FFE50.c,Shared level code,44,,,,ours
-func_L00_007093C0,matched/func_L00_007093C0.c,Level 00: Multiplayer Menu,276,,,,ours
-func_L00_0070ADF0,matched/func_L00_0070ADF0.c,Level 00: Multiplayer Menu,224,-O2 -G8,,,ours
-func_L00_0070CB48,matched/func_L00_0070CB48.c,Level 00: Multiplayer Menu,240,,,,ours
 func_L00_0070F208,matched/func_L00_0070F208.c,Level 00: Multiplayer Menu,128,,,,ours
 func_L00_0070FC58,matched/func_L00_0070FC58.c,Level 00: Multiplayer Menu,200,"-O2 -G8 -Wuninitialized -Wa,-G0 -ffunction-sections",,,ours
 func_L00_00713210,matched/func_L00_00713210.c,Level 00: Multiplayer Menu,36,@ee29,,,ours
+func_L00_00716DA0,matched/func_L00_00716DA0.c,Level 00: Multiplayer Menu,1824,,,,ours
 func_L00_00719E70,matched/func_L00_00719E70.c,Level 00: Multiplayer Menu,120,,,,ours
 func_L00_0071C498,matched/func_L00_0071C498.c,Level 00: Multiplayer Menu,472,,,,ours
-func_L00_0071EF40,matched/func_L00_0071EF40.c,Level 00: Multiplayer Menu,1252,-O2 -G8,,,ours
-func_L00_0071F7E0,matched/func_L00_0071F7E0.c,Level 00: Multiplayer Menu,1272,-O2 -G8,,,ours
 func_L00_0071FD40,matched/func_L00_0071FD40.c,Level 00: Multiplayer Menu,796,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_00729830,matched/func_L00_00729830.c,Level 00: Multiplayer Menu,832,-O2 -G8,,,ours
 func_L00_0072BD18,matched/func_L00_0072BD18.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0072EC88,matched/func_L00_0072EC88.c,Level 00: Multiplayer Menu,308,,,,ours
 func_L00_0073FAC8,matched/func_L00_0073FAC8.c,Level 00: Multiplayer Menu,116,,,,ours
-func_L00_00744BC8,matched/func_L00_00744BC8.c,Level 00: Multiplayer Menu,268,,,,ours
-func_L00_00744CE0,matched/func_L00_00744CE0.c,Level 00: Multiplayer Menu,1612,-O2 -G8,,,ours
 func_L00_00746378,matched/func_L00_00746378.c,Level 00: Multiplayer Menu,128,,,,ours
-func_L00_0074EA40,matched/func_L00_0074EA40.c,Level 00: Multiplayer Menu,416,,,,ours
-func_L00_0074EBE0,matched/func_L00_0074EBE0.c,Level 00: Multiplayer Menu,2228,-O2 -G8,,,ours
 func_L00_007515C0,matched/func_L00_007515C0.c,Level 00: Multiplayer Menu,560,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_0075CA98,matched/func_L00_0075CA98.c,Level 00: Multiplayer Menu,416,,,,ours
 func_L00_007644A8,matched/func_L00_007644A8.c,Level 00: Multiplayer Menu,136,,,,ours
 func_L00_007671F0,matched/func_L00_007671F0.c,Level 00: Multiplayer Menu,228,,,,ours
 func_L00_00767340,matched/func_L00_00767340.c,Level 00: Multiplayer Menu,228,,,,ours
@@ -315,7 +285,6 @@ func_L00_00768EE0,matched/func_L00_00768EE0.c,Level 00: Multiplayer Menu,36,-O2 
 func_L00_00769F08,matched/func_L00_00769F08.c,Level 00: Multiplayer Menu,956,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0076A2C8,matched/func_L00_0076A2C8.c,Level 00: Multiplayer Menu,908,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0076C350,matched/func_L00_0076C350.c,Level 00: Multiplayer Menu,188,-mno-split-addresses,,,ours
-func_L00_00771DD8,matched/func_L00_00771DD8.c,Level 00: Multiplayer Menu,1076,-O2 -G8 -Wuninitialized,,,ours
 func_L00_00777438,matched/func_L00_00777438.c,Level 00: Multiplayer Menu,228,,,,ours
 func_L00_0077A868,matched/func_L00_0077A868.c,Level 00: Multiplayer Menu,84,,,,ours
 func_L00_0077A8F8,matched/func_L00_0077A8F8.c,Level 00: Multiplayer Menu,84,,,,ours
@@ -326,7 +295,6 @@ func_L01_003CD2E8,matched/func_L01_003CD2E8.c,Shared level code,40,@ee29 -O2 -G8
 func_L01_00416028,matched/func_L01_00416028.c,Shared level code,140,-fno-schedule-insns,,,ours
 func_L01_0041BF08,matched/func_L01_0041BF08.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L01_00426B70,matched/func_L01_00426B70.c,Shared level code,132,,,,ours
-func_L01_00449D80,matched/func_L01_00449D80.c,Shared level code,168,-fno-schedule-insns -fno-schedule-insns2,,,ours
 func_L01_00454EE0,matched/func_L01_00454EE0.c,Level 01: Dreadzone Station (and 21),300,,,,ours
 func_L01_00456BC0,matched/func_L01_00456BC0.c,Level 01: Dreadzone Station (and 21),328,-ffast-math,,,ours
 func_L01_004570B0,matched/func_L01_004570B0.c,Shared level code,136,,,,ours
@@ -336,16 +304,13 @@ func_L01_00466938,matched/func_L01_00466938.c,Shared level code,140,-fno-schedul
 func_L01_004696F0,matched/func_L01_004696F0.c,Shared level code,132,,,,ours
 func_L01_004908D8,matched/func_L01_004908D8.c,Shared level code,32,@ee29 -O2 -G8,,,ours
 func_L01_004928C8,matched/func_L01_004928C8.c,Shared level code,124,,,,ours
-func_L01_004A4DF0,matched/func_L01_004A4DF0.c,Shared level code,940,,,,ours
 func_L01_004ABC18,matched/func_L01_004ABC18.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004B3C50,matched/func_L01_004B3C50.c,Shared level code,60,-O2 -G8 -Wuninitialized,,,ours
 func_L01_004BABA8,matched/func_L01_004BABA8.c,Shared level code,116,@ee29 -O2 -G8,,,ours
 func_L01_004BD6E0,matched/func_L01_004BD6E0.c,Level 01: Dreadzone Station (and 21),356,,,,ours
 func_L01_004BDAE8,matched/func_L01_004BDAE8.c,Level 01: Dreadzone Station (and 21),240,,,,ours
 func_L01_004BE5A0,matched/func_L01_004BE5A0.c,Shared level code,116,@ee29 -O2 -G8,,,ours
-func_L01_004C0500,matched/func_L01_004C0500.c,Shared level code,820,,,,ours
 func_L01_004C27A0,matched/func_L01_004C27A0.c,Shared level code,120,@ee29 -O2 -G16,,,ours
-func_L01_004C2ED8,matched/func_L01_004C2ED8.c,Shared level code,932,,,,ours
 func_L01_004C3E78,matched/func_L01_004C3E78.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004C66F8,matched/func_L01_004C66F8.c,Shared level code,120,@ee29 -O2 -G16,,,ours
 func_L01_004E3818,matched/func_L01_004E3818.c,Level 01: Dreadzone Station (and 21),184,-ffast-math,,,ours
@@ -371,16 +336,10 @@ func_L05_004EF380,matched/func_L05_004EF380.c,Level 05: Dark Cathedral (and 25),
 func_L05_004F1BD0,matched/func_L05_004F1BD0.c,Level 05: Dark Cathedral (and 25),120,@ee29 -O2 -G16,,,ours
 func_L05_004F3198,matched/func_L05_004F3198.c,Level 05: Dark Cathedral (and 25),68,-O2 -G0 -Wuninitialized,,,ours
 func_L05_004F31E0,matched/func_L05_004F31E0.c,Level 05: Dark Cathedral (and 25),72,,,,ours
-func_L06_004BF438,matched/func_L06_004BF438.c,Level 06: Temple Of Shaar (and 26),308,,,,ours
-func_L06_004C8650,matched/func_L06_004C8650.c,Level 06: Temple Of Shaar (and 26),276,,,,ours
 func_L07_004064C8,matched/func_L07_004064C8.c,Level 07: Valix Lighthouse (and 27),128,,,,ours
-func_L07_0049A860,matched/func_L07_0049A860.c,Level 07: Valix Lighthouse (and 27),472,-O2 -G8,,,ours
-func_L08_006710E8,matched/func_L08_006710E8.c,Shared level code,304,,,,ours
 func_L10_004DBF08,matched/func_L10_004DBF08.c,Shared level code,44,,,,ours
 func_L15_004A0E30,matched/func_L15_004A0E30.c,Level 15: Control Level (and 35),56,,,,ours
-func_L41_003BC1F0,matched/func_L41_003BC1F0.c,Level 41: Battledome Tower (all 22 multiplayer maps),176,-O2 -G8,,,ours
 func_L41_003DDB08,matched/func_L41_003DDB08.c,Level 41: Battledome Tower (all 22 multiplayer maps),88,,,,ours
-func_L41_0040ED70,matched/func_L41_0040ED70.c,Level 41: Battledome Tower (all 22 multiplayer maps),112,-G16,,,ours
 func_L41_00417340,matched/func_L41_00417340.c,Level 41: Battledome Tower (all 22 multiplayer maps),204,,,,ours
 func_L41_00443898,matched/func_L41_00443898.c,Level 41: Battledome Tower (all 22 multiplayer maps),68,-O2 -G8 -Wuninitialized,,,ours
 func_L41_004458F8,matched/func_L41_004458F8.c,Level 41: Battledome Tower (all 22 multiplayer maps),40,-Wuninitialized -mno-split-addresses,,,ours
@@ -433,6 +392,7 @@ func_0012CBE0,matched/reserved_by_others/func_0012CBE0.c,libm/w_drem,28,-O2 -G8,
 func_0012D4E8,matched/reserved_by_others/func_0012D4E8.c,main/core.text/0012xxxx,64,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012DE28,matched/reserved_by_others/func_0012DE28.c,main/core.text/0012xxxx,400,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012E5A0,matched/reserved_by_others/func_0012E5A0.c,main/core.text/0012xxxx,172,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00131A90,matched/reserved_by_others/func_00131A90.c,core/00131A90,1008,@ee29-01 -O2 -G2,,,reserved by another contributor (#112) or matched upstream since
 func_00136DA8,matched/reserved_by_others/func_00136DA8.c,main/core.text/0013xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00137058,matched/reserved_by_others/func_00137058.c,core/00137058,160,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001381B4,matched/reserved_by_others/func_001381B4.c,main/core.text/0013xxxx,212,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
@@ -453,6 +413,7 @@ func_001412A8,matched/reserved_by_others/func_001412A8.c,main/core.text/0014xxxx
 func_001430D0,matched/reserved_by_others/func_001430D0.c,main/core.text/0014xxxx,448,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00146390,matched/reserved_by_others/func_00146390.c,main/core.text/0014xxxx,304,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001469F8,matched/reserved_by_others/func_001469F8.c,main/core.text/0014xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00147810,matched/reserved_by_others/func_00147810.c,core/00147810,212,-G0 -fno-opt-stack,,,reserved by another contributor (#112) or matched upstream since
 func_0014A1D8,matched/reserved_by_others/func_0014A1D8.c,core/0014A1D8,88,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_0014CBD0,matched/reserved_by_others/func_0014CBD0.c,core/0014CBD0,208,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_0014EAA0,matched/reserved_by_others/func_0014EAA0.c,core/0014EAA0,140,@divpad,,,reserved by another contributor (#112) or matched upstream since
@@ -461,10 +422,14 @@ func_001582A8,matched/reserved_by_others/func_001582A8.c,core/001582A8,340,,,,re
 func_001593C8,matched/reserved_by_others/func_001593C8.c,core/001593C8,188,,,,reserved by another contributor (#112) or matched upstream since
 func_0015D818,matched/reserved_by_others/func_0015D818.c,core/0015D818,500,,,,reserved by another contributor (#112) or matched upstream since
 func_001629A0,matched/reserved_by_others/func_001629A0.c,core/001629A0,688,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
+func_003FE980,matched/reserved_by_others/func_003FE980.c,game/003FE980,104,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_0041D860,matched/reserved_by_others/func_0041D860.c,game/0041D860,232,,,,reserved by another contributor (#112) or matched upstream since
+func_00424490,matched/reserved_by_others/func_00424490.c,game/00424490,228,,,,reserved by another contributor (#112) or matched upstream since
 func_0042B7D8,matched/reserved_by_others/func_0042B7D8.c,game/0042B7D8,384,,,,reserved by another contributor (#112) or matched upstream since
 func_00430DF0,matched/reserved_by_others/func_00430DF0.c,game/00430DF0,144,,,,reserved by another contributor (#112) or matched upstream since
+func_0043A118,matched/reserved_by_others/func_0043A118.c,game/0043A118,196,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_0043A760,matched/reserved_by_others/func_0043A760.c,game/0043A760,184,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
+func_0043C790,matched/reserved_by_others/func_0043C790.c,game/0043C790,168,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_0043D360,matched/reserved_by_others/func_0043D360.c,game/0043D360,348,,,,reserved by another contributor (#112) or matched upstream since
 func_004469E8,matched/reserved_by_others/func_004469E8.c,game/004469E8,104,,,,reserved by another contributor (#112) or matched upstream since
 func_00446A70,matched/reserved_by_others/func_00446A70.c,game/00446A70,248,,,,reserved by another contributor (#112) or matched upstream since
@@ -474,19 +439,25 @@ func_00449448,matched/reserved_by_others/func_00449448.c,game/00449448,160,,,,re
 func_0044A238,matched/reserved_by_others/func_0044A238.c,game/0044A238,460,,,,reserved by another contributor (#112) or matched upstream since
 func_0044A5C8,matched/reserved_by_others/func_0044A5C8.c,game/0044A5C8,516,,,,reserved by another contributor (#112) or matched upstream since
 func_0044A7D0,matched/reserved_by_others/func_0044A7D0.c,game/0044A7D0,640,,,,reserved by another contributor (#112) or matched upstream since
+func_0044B080,matched/reserved_by_others/func_0044B080.c,game/0044B080,136,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_0044B278,matched/reserved_by_others/func_0044B278.c,game/0044B278,1032,,,,reserved by another contributor (#112) or matched upstream since
+func_0044CFE8,matched/reserved_by_others/func_0044CFE8.c,game/0044CFE8,356,,,,reserved by another contributor (#112) or matched upstream since
 func_0044D150,matched/reserved_by_others/func_0044D150.c,game/0044D150,84,-G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_0044D818,matched/reserved_by_others/func_0044D818.c,game/0044D818,280,,,,reserved by another contributor (#112) or matched upstream since
 func_0044F6F0,matched/reserved_by_others/func_0044F6F0.c,game/0044F6F0,576,,,,reserved by another contributor (#112) or matched upstream since
 func_00452A98,matched/reserved_by_others/func_00452A98.c,game/00452A98,540,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_00454060,matched/reserved_by_others/func_00454060.c,game/00454060,500,,,,reserved by another contributor (#112) or matched upstream since
+func_004586F8,matched/reserved_by_others/func_004586F8.c,game/004586F8,468,-fno-sched-spec -fno-strength-reduce,,,reserved by another contributor (#112) or matched upstream since
 func_0045D888,matched/reserved_by_others/func_0045D888.c,game/0045D888,196,,,,reserved by another contributor (#112) or matched upstream since
 func_0045DAC0,matched/reserved_by_others/func_0045DAC0.c,game/0045DAC0,180,,,,reserved by another contributor (#112) or matched upstream since
+func_0045DC60,matched/reserved_by_others/func_0045DC60.c,game/0045DC60,412,,,,reserved by another contributor (#112) or matched upstream since
 func_0045E160,matched/reserved_by_others/func_0045E160.c,game/0045E160,124,,,,reserved by another contributor (#112) or matched upstream since
+func_0045E250,matched/reserved_by_others/func_0045E250.c,game/0045E250,268,,,,reserved by another contributor (#112) or matched upstream since
 func_0045E360,matched/reserved_by_others/func_0045E360.c,game/0045E360,108,,,,reserved by another contributor (#112) or matched upstream since
 func_0045EB60,matched/reserved_by_others/func_0045EB60.c,game/0045EB60,200,,,,reserved by another contributor (#112) or matched upstream since
 func_0045F498,matched/reserved_by_others/func_0045F498.c,game/0045F498,576,,,,reserved by another contributor (#112) or matched upstream since
 func_00461CD8,matched/reserved_by_others/func_00461CD8.c,game/00461CD8,300,,,,reserved by another contributor (#112) or matched upstream since
+func_00462910,matched/reserved_by_others/func_00462910.c,game/00462910,356,,,,reserved by another contributor (#112) or matched upstream since
 func_004631B8,matched/reserved_by_others/func_004631B8.c,game/004631B8,292,,,,reserved by another contributor (#112) or matched upstream since
 func_004645E8,matched/reserved_by_others/func_004645E8.c,game/004645E8,400,,,,reserved by another contributor (#112) or matched upstream since
 func_00465B40,matched/reserved_by_others/func_00465B40.c,game/00465B40,196,,,,reserved by another contributor (#112) or matched upstream since
@@ -505,6 +476,7 @@ func_00490400,matched/reserved_by_others/func_00490400.c,game/00490400,1140,,,,r
 func_0049A3A8,matched/reserved_by_others/func_0049A3A8.c,game/0049A3A8,56,,,,reserved by another contributor (#112) or matched upstream since
 func_004A4BC0,matched/reserved_by_others/func_004A4BC0.c,game/004A4BC0,324,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_004AB120,matched/reserved_by_others/func_004AB120.c,game/004AB120,72,,,,reserved by another contributor (#112) or matched upstream since
+func_004AF338,matched/reserved_by_others/func_004AF338.c,game/004AF338,460,-O2 -G16 -fopt-stack -mno-check-zero-division -ffunction-sections,,,reserved by another contributor (#112) or matched upstream since
 func_004B1260,matched/reserved_by_others/func_004B1260.c,game/004B1260,904,-O2 -G8 -mvu0-use-vf0-vf2 @divpad,,,reserved by another contributor (#112) or matched upstream since
 func_004B2610,matched/reserved_by_others/func_004B2610.c,game/004B2610,220,,,,reserved by another contributor (#112) or matched upstream since
 func_004B5FF0,matched/reserved_by_others/func_004B5FF0.c,game/004B5FF0,900,,,,reserved by another contributor (#112) or matched upstream since
@@ -522,6 +494,7 @@ func_004CA1D0,matched/reserved_by_others/func_004CA1D0.c,game/004CA1D0,996,,,,re
 func_004D05E0,matched/reserved_by_others/func_004D05E0.c,game/004D05E0,584,,,,reserved by another contributor (#112) or matched upstream since
 func_004D3EF8,matched/reserved_by_others/func_004D3EF8.c,game/004D3EF8,1072,,,,reserved by another contributor (#112) or matched upstream since
 func_004DC200,matched/reserved_by_others/func_004DC200.c,game/004DC200,200,,,,reserved by another contributor (#112) or matched upstream since
+func_004DEEF8,matched/reserved_by_others/func_004DEEF8.c,game/004DEEF8,128,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_004E25E8,matched/reserved_by_others/func_004E25E8.c,game/004E25E8,772,,,,reserved by another contributor (#112) or matched upstream since
 func_004E2B40,matched/reserved_by_others/func_004E2B40.c,game/004E2B40,328,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_004E2C88,matched/reserved_by_others/func_004E2C88.c,game/004E2C88,148,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
@@ -558,6 +531,8 @@ func_L00_004EF918,matched/reserved_by_others/func_L00_004EF918.c,Level 00: Multi
 func_L00_004EFC10,matched/reserved_by_others/func_L00_004EFC10.c,Level 00: Multiplayer Menu,276,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004F7448,matched/reserved_by_others/func_L00_004F7448.c,Level 00: Multiplayer Menu,136,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004F79A0,matched/reserved_by_others/func_L00_004F79A0.c,Level 00: Multiplayer Menu,72,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
+func_L00_004F7ED8,matched/reserved_by_others/func_L00_004F7ED8.c,Level 00: Multiplayer Menu,72,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_L00_004F93B8,matched/reserved_by_others/func_L00_004F93B8.c,Level 00: Multiplayer Menu,160,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004FB1A0,matched/reserved_by_others/func_L00_004FB1A0.c,Level 00: Multiplayer Menu,656,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004FB430,matched/reserved_by_others/func_L00_004FB430.c,Level 00: Multiplayer Menu,1180,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004FD7B8,matched/reserved_by_others/func_L00_004FD7B8.c,Level 00: Multiplayer Menu,496,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
@@ -583,6 +558,7 @@ func_L00_0050B520,matched/reserved_by_others/func_L00_0050B520.c,Level 00: Multi
 func_L00_0050CAE0,matched/reserved_by_others/func_L00_0050CAE0.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0050CCF8,matched/reserved_by_others/func_L00_0050CCF8.c,Level 00: Multiplayer Menu,236,@ee296 -O2 -G0 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0050D068,matched/reserved_by_others/func_L00_0050D068.c,Level 00: Multiplayer Menu,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0050D7A0,matched/reserved_by_others/func_L00_0050D7A0.c,Level 00: Multiplayer Menu,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0050DA18,matched/reserved_by_others/func_L00_0050DA18.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0050DB28,matched/reserved_by_others/func_L00_0050DB28.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00511170,matched/reserved_by_others/func_L00_00511170.c,Level 00: Multiplayer Menu,176,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
@@ -622,6 +598,7 @@ func_L00_00532EC8,matched/reserved_by_others/func_L00_00532EC8.c,Level 00: Multi
 func_L00_00533008,matched/reserved_by_others/func_L00_00533008.c,Level 00: Multiplayer Menu,104,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00533070,matched/reserved_by_others/func_L00_00533070.c,Level 00: Multiplayer Menu,76,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_005330D8,matched/reserved_by_others/func_L00_005330D8.c,Level 00: Multiplayer Menu,80,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00533E40,matched/reserved_by_others/func_L00_00533E40.c,Level 00: Multiplayer Menu,276,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00535300,matched/reserved_by_others/func_L00_00535300.c,Level 00: Multiplayer Menu,564,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0053B3B0,matched/reserved_by_others/func_L00_0053B3B0.c,Level 00: Multiplayer Menu,1360,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0053C308,matched/reserved_by_others/func_L00_0053C308.c,Level 00: Multiplayer Menu,24,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
@@ -632,6 +609,8 @@ func_L00_00541BE0,matched/reserved_by_others/func_L00_00541BE0.c,Level 00: Multi
 func_L00_00548458,matched/reserved_by_others/func_L00_00548458.c,Level 00: Multiplayer Menu,68,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00552048,matched/reserved_by_others/func_L00_00552048.c,Level 00: Multiplayer Menu,608,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00556ED8,matched/reserved_by_others/func_L00_00556ED8.c,Level 00: Multiplayer Menu,80,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00558E18,matched/reserved_by_others/func_L00_00558E18.c,Level 00: Multiplayer Menu,400,"@ee296 -O2 -G0 -Wa,-G0 -fno-gcse",,,reserved by another contributor (#112) or matched upstream since
+func_L00_0055A5E0,matched/reserved_by_others/func_L00_0055A5E0.c,Level 00: Multiplayer Menu,396,@ee296 -O2 -G0 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00576600,matched/reserved_by_others/func_L00_00576600.c,Shared level code,140,-fno-schedule-insns,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00583100,matched/reserved_by_others/func_L00_00583100.c,Shared level code,80,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00595D38,matched/reserved_by_others/func_L00_00595D38.c,Shared level code,128,,,,reserved by another contributor (#112) or matched upstream since
@@ -654,11 +633,14 @@ func_L00_006B5158,matched/reserved_by_others/func_L00_006B5158.c,Shared level co
 func_L00_006CDE8C,matched/reserved_by_others/func_L00_006CDE8C.c,Shared level code,12,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_006D1E38,matched/reserved_by_others/func_L00_006D1E38.c,Shared level code,188,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00708EB8,matched/reserved_by_others/func_L00_00708EB8.c,Level 00: Multiplayer Menu,184,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_007093C0,matched/reserved_by_others/func_L00_007093C0.c,Level 00: Multiplayer Menu,276,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007099C8,matched/reserved_by_others/func_L00_007099C8.c,Level 00: Multiplayer Menu,36,-Wuninitialized,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00709A20,matched/reserved_by_others/func_L00_00709A20.c,Level 00: Multiplayer Menu,48,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0070A530,matched/reserved_by_others/func_L00_0070A530.c,Level 00: Multiplayer Menu,188,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0070ADF0,matched/reserved_by_others/func_L00_0070ADF0.c,Level 00: Multiplayer Menu,224,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0070AFF0,matched/reserved_by_others/func_L00_0070AFF0.c,Level 00: Multiplayer Menu,168,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0070B310,matched/reserved_by_others/func_L00_0070B310.c,Level 00: Multiplayer Menu,80,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0070CB48,matched/reserved_by_others/func_L00_0070CB48.c,Level 00: Multiplayer Menu,240,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0070FB90,matched/reserved_by_others/func_L00_0070FB90.c,Level 00: Multiplayer Menu,200,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007119A8,matched/reserved_by_others/func_L00_007119A8.c,Level 00: Multiplayer Menu,164,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007122D0,matched/reserved_by_others/func_L00_007122D0.c,Level 00: Multiplayer Menu,196,,,,reserved by another contributor (#112) or matched upstream since
@@ -672,7 +654,9 @@ func_L00_0071B3C8,matched/reserved_by_others/func_L00_0071B3C8.c,Level 00: Multi
 func_L00_0071C830,matched/reserved_by_others/func_L00_0071C830.c,Level 00: Multiplayer Menu,1048,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0071CC78,matched/reserved_by_others/func_L00_0071CC78.c,Level 00: Multiplayer Menu,588,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0071D278,matched/reserved_by_others/func_L00_0071D278.c,Level 00: Multiplayer Menu,2708,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0071EF40,matched/reserved_by_others/func_L00_0071EF40.c,Level 00: Multiplayer Menu,1252,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0071F458,matched/reserved_by_others/func_L00_0071F458.c,Level 00: Multiplayer Menu,856,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0071F7E0,matched/reserved_by_others/func_L00_0071F7E0.c,Level 00: Multiplayer Menu,1272,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00720720,matched/reserved_by_others/func_L00_00720720.c,Level 00: Multiplayer Menu,1976,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00721C10,matched/reserved_by_others/func_L00_00721C10.c,Level 00: Multiplayer Menu,916,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00721FD8,matched/reserved_by_others/func_L00_00721FD8.c,Level 00: Multiplayer Menu,412,-mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
@@ -680,6 +664,7 @@ func_L00_00722AF8,matched/reserved_by_others/func_L00_00722AF8.c,Level 00: Multi
 func_L00_00726228,matched/reserved_by_others/func_L00_00726228.c,Level 00: Multiplayer Menu,532,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00726490,matched/reserved_by_others/func_L00_00726490.c,Level 00: Multiplayer Menu,988,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00728050,matched/reserved_by_others/func_L00_00728050.c,Level 00: Multiplayer Menu,156,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00729830,matched/reserved_by_others/func_L00_00729830.c,Level 00: Multiplayer Menu,832,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00730510,matched/reserved_by_others/func_L00_00730510.c,Level 00: Multiplayer Menu,72,-Wuninitialized,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00732418,matched/reserved_by_others/func_L00_00732418.c,Level 00: Multiplayer Menu,1100,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00732898,matched/reserved_by_others/func_L00_00732898.c,Level 00: Multiplayer Menu,1072,,,,reserved by another contributor (#112) or matched upstream since
@@ -690,11 +675,15 @@ func_L00_0073D9E8,matched/reserved_by_others/func_L00_0073D9E8.c,Level 00: Multi
 func_L00_00741800,matched/reserved_by_others/func_L00_00741800.c,Level 00: Multiplayer Menu,192,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00742F30,matched/reserved_by_others/func_L00_00742F30.c,Level 00: Multiplayer Menu,1564,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00743580,matched/reserved_by_others/func_L00_00743580.c,Level 00: Multiplayer Menu,1908,-fno-gcse,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00744BC8,matched/reserved_by_others/func_L00_00744BC8.c,Level 00: Multiplayer Menu,268,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00744CE0,matched/reserved_by_others/func_L00_00744CE0.c,Level 00: Multiplayer Menu,1612,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007484D8,matched/reserved_by_others/func_L00_007484D8.c,Level 00: Multiplayer Menu,1064,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0074A5B8,matched/reserved_by_others/func_L00_0074A5B8.c,Level 00: Multiplayer Menu,1752,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0074ACE8,matched/reserved_by_others/func_L00_0074ACE8.c,Level 00: Multiplayer Menu,880,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0074BE68,matched/reserved_by_others/func_L00_0074BE68.c,Level 00: Multiplayer Menu,812,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0074D168,matched/reserved_by_others/func_L00_0074D168.c,Level 00: Multiplayer Menu,1400,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0074EA40,matched/reserved_by_others/func_L00_0074EA40.c,Level 00: Multiplayer Menu,416,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0074EBE0,matched/reserved_by_others/func_L00_0074EBE0.c,Level 00: Multiplayer Menu,2228,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00751C28,matched/reserved_by_others/func_L00_00751C28.c,Level 00: Multiplayer Menu,2144,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007524B0,matched/reserved_by_others/func_L00_007524B0.c,Level 00: Multiplayer Menu,392,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00752858,matched/reserved_by_others/func_L00_00752858.c,Level 00: Multiplayer Menu,120,,,,reserved by another contributor (#112) or matched upstream since
@@ -708,6 +697,7 @@ func_L00_00755A50,matched/reserved_by_others/func_L00_00755A50.c,Level 00: Multi
 func_L00_00755AD8,matched/reserved_by_others/func_L00_00755AD8.c,Level 00: Multiplayer Menu,136,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00758C38,matched/reserved_by_others/func_L00_00758C38.c,Level 00: Multiplayer Menu,1376,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00759198,matched/reserved_by_others/func_L00_00759198.c,Level 00: Multiplayer Menu,132,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_0075CA98,matched/reserved_by_others/func_L00_0075CA98.c,Level 00: Multiplayer Menu,416,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0075F078,matched/reserved_by_others/func_L00_0075F078.c,Level 00: Multiplayer Menu,192,-mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0075FED0,matched/reserved_by_others/func_L00_0075FED0.c,Level 00: Multiplayer Menu,492,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_007621C0,matched/reserved_by_others/func_L00_007621C0.c,Level 00: Multiplayer Menu,936,,,,reserved by another contributor (#112) or matched upstream since
@@ -719,6 +709,7 @@ func_L00_00765628,matched/reserved_by_others/func_L00_00765628.c,Level 00: Multi
 func_L00_0076EA40,matched/reserved_by_others/func_L00_0076EA40.c,Level 00: Multiplayer Menu,156,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0076EDD8,matched/reserved_by_others/func_L00_0076EDD8.c,Level 00: Multiplayer Menu,1032,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00771888,matched/reserved_by_others/func_L00_00771888.c,Level 00: Multiplayer Menu,228,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_00771DD8,matched/reserved_by_others/func_L00_00771DD8.c,Level 00: Multiplayer Menu,1076,-O2 -G8 -Wuninitialized,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00777520,matched/reserved_by_others/func_L00_00777520.c,Level 00: Multiplayer Menu,560,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0077A768,matched/reserved_by_others/func_L00_0077A768.c,Level 00: Multiplayer Menu,40,-O2 -G8 -Wuninitialized,,,reserved by another contributor (#112) or matched upstream since
 func_L00_0077D528,matched/reserved_by_others/func_L00_0077D528.c,Level 00: Multiplayer Menu,96,@divpad,,,reserved by another contributor (#112) or matched upstream since
@@ -745,6 +736,7 @@ func_L01_004281E8,matched/reserved_by_others/func_L01_004281E8.c,Shared level co
 func_L01_0043A0B8,matched/reserved_by_others/func_L01_0043A0B8.c,Shared level code,804,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_0043B5A0,matched/reserved_by_others/func_L01_0043B5A0.c,Shared level code,920,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004414B0,matched/reserved_by_others/func_L01_004414B0.c,Shared level code,216,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_00449D80,matched/reserved_by_others/func_L01_00449D80.c,Shared level code,168,-fno-schedule-insns -fno-schedule-insns2,,,reserved by another contributor (#112) or matched upstream since
 func_L01_0044A0F0,matched/reserved_by_others/func_L01_0044A0F0.c,Shared level code,140,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_0044E730,matched/reserved_by_others/func_L01_0044E730.c,Shared level code,212,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_00453320,matched/reserved_by_others/func_L01_00453320.c,Shared level code,252,,,,reserved by another contributor (#112) or matched upstream since
@@ -769,6 +761,7 @@ func_L01_00491998,matched/reserved_by_others/func_L01_00491998.c,Shared level co
 func_L01_00491C18,matched/reserved_by_others/func_L01_00491C18.c,Shared level code,156,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004939C0,matched/reserved_by_others/func_L01_004939C0.c,Level 01: Dreadzone Station (and 21),292,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_00494A80,matched/reserved_by_others/func_L01_00494A80.c,Shared level code,648,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004A4DF0,matched/reserved_by_others/func_L01_004A4DF0.c,Shared level code,940,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004A7DA0,matched/reserved_by_others/func_L01_004A7DA0.c,Shared level code,592,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004AB278,matched/reserved_by_others/func_L01_004AB278.c,Shared level code,232,-mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004AED00,matched/reserved_by_others/func_L01_004AED00.c,Shared level code,116,@divpad,,,reserved by another contributor (#112) or matched upstream since
@@ -778,8 +771,10 @@ func_L01_004B6BA8,matched/reserved_by_others/func_L01_004B6BA8.c,Shared level co
 func_L01_004B6FB0,matched/reserved_by_others/func_L01_004B6FB0.c,Shared level code,180,-ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004B7068,matched/reserved_by_others/func_L01_004B7068.c,Shared level code,104,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004B9048,matched/reserved_by_others/func_L01_004B9048.c,Shared level code,140,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004C0500,matched/reserved_by_others/func_L01_004C0500.c,Shared level code,820,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004C1828,matched/reserved_by_others/func_L01_004C1828.c,Shared level code,224,-O2 -G8 -fopt-stack -mno-check-zero-division @divpad,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004C2178,matched/reserved_by_others/func_L01_004C2178.c,Shared level code,376,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004C2ED8,matched/reserved_by_others/func_L01_004C2ED8.c,Shared level code,932,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004C45A0,matched/reserved_by_others/func_L01_004C45A0.c,Shared level code,116,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004C8158,matched/reserved_by_others/func_L01_004C8158.c,Shared level code,252,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004CA648,matched/reserved_by_others/func_L01_004CA648.c,Shared level code,108,-G16,,,reserved by another contributor (#112) or matched upstream since
@@ -840,10 +835,14 @@ func_L06_00400E20,matched/reserved_by_others/func_L06_00400E20.c,Level 06: Templ
 func_L06_00401038,matched/reserved_by_others/func_L06_00401038.c,Level 06: Temple Of Shaar (and 26),112,,,,reserved by another contributor (#112) or matched upstream since
 func_L06_004012F8,matched/reserved_by_others/func_L06_004012F8.c,Level 06: Temple Of Shaar (and 26),84,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_L06_004013F0,matched/reserved_by_others/func_L06_004013F0.c,Level 06: Temple Of Shaar (and 26),112,-ffast-math,,,reserved by another contributor (#112) or matched upstream since
+func_L06_004BF438,matched/reserved_by_others/func_L06_004BF438.c,Level 06: Temple Of Shaar (and 26),308,,,,reserved by another contributor (#112) or matched upstream since
 func_L06_004C8248,matched/reserved_by_others/func_L06_004C8248.c,Shared level code,160,,,,reserved by another contributor (#112) or matched upstream since
+func_L06_004C8650,matched/reserved_by_others/func_L06_004C8650.c,Level 06: Temple Of Shaar (and 26),276,,,,reserved by another contributor (#112) or matched upstream since
+func_L07_0049A860,matched/reserved_by_others/func_L07_0049A860.c,Level 07: Valix Lighthouse (and 27),472,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L08_004B8078,matched/reserved_by_others/func_L08_004B8078.c,Level 08: Mining Facility (and 28),96,,,,reserved by another contributor (#112) or matched upstream since
 func_L08_004B8130,matched/reserved_by_others/func_L08_004B8130.c,Level 08: Mining Facility (and 28),96,,,,reserved by another contributor (#112) or matched upstream since
 func_L08_004B81B8,matched/reserved_by_others/func_L08_004B81B8.c,Level 08: Mining Facility (and 28),264,@divpad,,,reserved by another contributor (#112) or matched upstream since
+func_L08_006710E8,matched/reserved_by_others/func_L08_006710E8.c,Shared level code,304,,,,reserved by another contributor (#112) or matched upstream since
 func_L10_004D5430,matched/reserved_by_others/func_L10_004D5430.c,Level 10: Torval Ruins (and 30),100,-O2,,,reserved by another contributor (#112) or matched upstream since
 func_L11_003FEBC8,matched/reserved_by_others/func_L11_003FEBC8.c,Shared level code,124,-ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_L15_0049FFA0,matched/reserved_by_others/func_L15_0049FFA0.c,Level 15: Control Level (and 35),512,-O2 -G8 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
@@ -860,8 +859,10 @@ func_L15_004D6F40,matched/reserved_by_others/func_L15_004D6F40.c,Level 15: Contr
 func_L15_004DD538,matched/reserved_by_others/func_L15_004DD538.c,Level 15: Control Level (and 35),88,,,,reserved by another contributor (#112) or matched upstream since
 func_L15_004DD590,matched/reserved_by_others/func_L15_004DD590.c,Level 15: Control Level (and 35),196,,,,reserved by another contributor (#112) or matched upstream since
 func_L15_004EC280,matched/reserved_by_others/func_L15_004EC280.c,Level 15: Control Level (and 35),128,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_003BC1F0,matched/reserved_by_others/func_L41_003BC1F0.c,Level 41: Battledome Tower (all 22 multiplayer maps),176,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L41_0040DD68,matched/reserved_by_others/func_L41_0040DD68.c,Level 41: Battledome Tower (all 22 multiplayer maps),304,,,,reserved by another contributor (#112) or matched upstream since
 func_L41_0040E150,matched/reserved_by_others/func_L41_0040E150.c,Level 41: Battledome Tower (all 22 multiplayer maps),196,,,,reserved by another contributor (#112) or matched upstream since
+func_L41_0040ED70,matched/reserved_by_others/func_L41_0040ED70.c,Level 41: Battledome Tower (all 22 multiplayer maps),112,-G16,,,reserved by another contributor (#112) or matched upstream since
 func_L41_0040F5C0,matched/reserved_by_others/func_L41_0040F5C0.c,Level 41: Battledome Tower (all 22 multiplayer maps),244,,,,reserved by another contributor (#112) or matched upstream since
 func_L41_00440B38,matched/reserved_by_others/func_L41_00440B38.c,Level 41: Battledome Tower (all 22 multiplayer maps),280,,,,reserved by another contributor (#112) or matched upstream since
 func_L41_00440E00,matched/reserved_by_others/func_L41_00440E00.c,Level 41: Battledome Tower (all 22 multiplayer maps),152,,,,reserved by another contributor (#112) or matched upstream since
