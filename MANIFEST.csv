@@ -71,7 +71,6 @@ func_L00_004FEA10,matched/func_L00_004FEA10.c,Level 00: Multiplayer Menu,332,@ee
 func_L00_00507938,matched/func_L00_00507938.c,Level 00: Multiplayer Menu,440,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00508528,matched/func_L00_00508528.c,,,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005543D8,matched/func_L00_005543D8.c,,,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_005898E8,matched/func_L00_005898E8.c,Shared level code,1600,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0060D838,matched/func_L00_0060D838.c,Shared level code,528,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_L00_0060E440,matched/func_L00_0060E440.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
 func_L00_00615D50,matched/func_L00_00615D50.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
@@ -529,6 +528,7 @@ func_L00_0055A5E0,matched/reserved_by_others/func_L00_0055A5E0.c,Level 00: Multi
 func_L00_0055A8E8,matched/reserved_by_others/func_L00_0055A8E8.c,Level 00: Multiplayer Menu,132,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00576600,matched/reserved_by_others/func_L00_00576600.c,Shared level code,140,-fno-schedule-insns,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00583100,matched/reserved_by_others/func_L00_00583100.c,Shared level code,80,,,,reserved by another contributor (#112) or matched upstream since
+func_L00_005898E8,matched/reserved_by_others/func_L00_005898E8.c,Shared level code,1600,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00595D38,matched/reserved_by_others/func_L00_00595D38.c,Shared level code,128,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_00596268,matched/reserved_by_others/func_L00_00596268.c,Shared level code,140,,,,reserved by another contributor (#112) or matched upstream since
 func_L00_005B2BD0,matched/reserved_by_others/func_L00_005B2BD0.c,Shared level code,484,-O2 -G8 -fopt-stack -mno-check-zero-division,,,reserved by another contributor (#112) or matched upstream since
