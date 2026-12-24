@@ -44,17 +44,9 @@ func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
 func_004E7450,matched/func_004E7450.c,main/.text/004Exxxx,204,,,,ours
 func_004E7708,matched/func_004E7708.c,main/.text/004Exxxx,296,,,,ours
 func_004E80F8,matched/func_004E80F8.c,main/.text/004Exxxx,112,,,,ours
-func_004EF608,matched/func_004EF608.c,main/.text/004Exxxx,152,,,,ours
 func_004F05C0,matched/func_004F05C0.c,main/.text/004Fxxxx,60,,,,ours
 func_004F1010,matched/func_004F1010.c,main/.text/004Fxxxx,488,,,,ours
 func_004F2268,matched/func_004F2268.c,main/.text/004Fxxxx,88,,,,ours
-func_01EA51A0,matched/func_01EA51A0.c,main/net.text/01EAxxxx,216,@ee296 -O2 -G0,,,ours
-func_01EA5370,matched/func_01EA5370.c,main/net.text/01EAxxxx,384,@ee296 -O2 -G0,,,ours
-func_01EB56A0,matched/func_01EB56A0.c,main/net.text/01EBxxxx,184,@ee296 -O2 -G0,,,ours
-func_01EFB540,matched/func_01EFB540.c,main/net.text/01EFxxxx,160,"@ee296 -Os -G0 -mno-split-addresses -Wa,-mips4",,,ours
-func_01EFCFDC,matched/func_01EFCFDC.c,main/net.text/01EFxxxx,264,@ee296 -Os -G0 -mno-split-addresses,,,ours
-func_01F077F8,matched/func_01F077F8.c,main/net.text/01F0xxxx,308,@ee296 -Os -G0 -mno-split-addresses -fno-optimize-sibling-calls,,,ours
-func_01F0BDDC,matched/func_01F0BDDC.c,main/net.text/01F0xxxx,252,"@ee296 -O2 -G0 -fno-gcse -mno-split-addresses -Wa,-mips4",,,ours
 func_L00_004FBA60,matched/func_L00_004FBA60.c,Level 00: Multiplayer Menu,224,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_00507938,matched/func_L00_00507938.c,Level 00: Multiplayer Menu,248,@ee29 @eeas -O2 -G8 -fno-strict-aliasing,,,ours
 func_L00_005543D8,matched/func_L00_005543D8.c,Level 00: Multiplayer Menu,168,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
@@ -65,7 +57,6 @@ func_L00_006E8D70,matched/func_L00_006E8D70.c,Shared level code,4,-O2 -G8 -fopt-
 func_L00_0072BD18,matched/func_L00_0072BD18.c,Level 00: Multiplayer Menu,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_00768EE0,matched/func_L00_00768EE0.c,Level 00: Multiplayer Menu,36,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L01_0041BF08,matched/func_L01_0041BF08.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L01_004571E8,matched/func_L01_004571E8.c,Shared level code,116,@ee29 -O2 -G8,,,ours
 func_L01_00627610,matched/func_L01_00627610.c,Shared level code,124,,,,ours
 func_L01_006AEA28,matched/func_L01_006AEA28.c,Shared level code,56,,,,ours
 func_L02_003F7288,matched/func_L02_003F7288.c,Shared level code,128,,,,ours
@@ -278,6 +269,7 @@ func_004E2B40,matched/reserved_by_others/func_004E2B40.c,game/004E2B40,328,@divp
 func_004E2C88,matched/reserved_by_others/func_004E2C88.c,game/004E2C88,148,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_004EE248,matched/reserved_by_others/func_004EE248.c,game/004EE248,288,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_004EF430,matched/reserved_by_others/func_004EF430.c,game/004EF430,472,,,,reserved by another contributor (#112) or matched upstream since
+func_004EF608,matched/reserved_by_others/func_004EF608.c,game/004EF608,152,,,,reserved by another contributor (#112) or matched upstream since
 func_004F0600,matched/reserved_by_others/func_004F0600.c,game/004F0600,76,,,,reserved by another contributor (#112) or matched upstream since
 func_004F1718,matched/reserved_by_others/func_004F1718.c,main/.text/004Fxxxx,304,,,,reserved by another contributor (#112) or matched upstream since
 func_004F3608,matched/reserved_by_others/func_004F3608.c,game/004F3608,500,,,,reserved by another contributor (#112) or matched upstream since
@@ -304,11 +296,14 @@ func_0054B150,matched/reserved_by_others/func_0054B150.c,game/0054B150,304,@divp
 func_01E9BA68,matched/reserved_by_others/func_01E9BA68.c,net/01E9BA68,116,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01E9F690,matched/reserved_by_others/func_01E9F690.c,net/01E9F690,152,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EA4D10,matched/reserved_by_others/func_01EA4D10.c,net/01EA4D10,256,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_01EA51A0,matched/reserved_by_others/func_01EA51A0.c,net/01EA51A0,216,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_01EA5370,matched/reserved_by_others/func_01EA5370.c,net/01EA5370,384,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EA8AC8,matched/reserved_by_others/func_01EA8AC8.c,net/01EA8AC8,172,"@ee296 @eeas -O2 -G0 -Wa,-g",,,reserved by another contributor (#112) or matched upstream since
 func_01EA8CF0,matched/reserved_by_others/func_01EA8CF0.c,net/01EA8CF0,140,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EA92A0,matched/reserved_by_others/func_01EA92A0.c,net/01EA92A0,280,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EA9ED8,matched/reserved_by_others/func_01EA9ED8.c,net/01EA9ED8,164,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01EAE980,matched/reserved_by_others/func_01EAE980.c,net/01EAE980,200,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_01EB56A0,matched/reserved_by_others/func_01EB56A0.c,net/01EB56A0,184,@ee296 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EBCD70,matched/reserved_by_others/func_01EBCD70.c,net/01EBCD70,240,@ee296 -O2 -G0 -fno-strict-aliasing,,,reserved by another contributor (#112) or matched upstream since
 func_01EC34D8,matched/reserved_by_others/func_01EC34D8.c,net/01EC34D8,168,@ee32-040921 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_01EC38D0,matched/reserved_by_others/func_01EC38D0.c,net/01EC38D0,288,@ee32-040921 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
@@ -348,14 +343,18 @@ func_01EF2D10,matched/reserved_by_others/func_01EF2D10.c,net/01EF2D10,120,@ee296
 func_01EF505C,matched/reserved_by_others/func_01EF505C.c,net/01EF505C,204,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01EFAB00,matched/reserved_by_others/func_01EFAB00.c,net/01EFAB00,416,@ee296 -Os -G0 -fno-gcse -falign-jumps=1 -falign-loops=1 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01EFB4E8,matched/reserved_by_others/func_01EFB4E8.c,net/01EFB4E8,88,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_01EFB540,matched/reserved_by_others/func_01EFB540.c,net/01EFB540,160,"@ee296 -Os -G0 -mno-split-addresses -Wa,-mips4",,,reserved by another contributor (#112) or matched upstream since
 func_01EFB760,matched/reserved_by_others/func_01EFB760.c,net/01EFB760,200,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01EFC814,matched/reserved_by_others/func_01EFC814.c,net/01EFC814,384,@ee296 -O2 -G0 -falign-jumps=1 -fno-gcse -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_01EFCFDC,matched/reserved_by_others/func_01EFCFDC.c,net/01EFCFDC,264,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01F00608,matched/reserved_by_others/func_01F00608.c,net/01F00608,380,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01F04EC4,matched/reserved_by_others/func_01F04EC4.c,net/01F04EC4,160,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_01F077F8,matched/reserved_by_others/func_01F077F8.c,net/01F077F8,308,@ee296 -Os -G0 -mno-split-addresses -fno-optimize-sibling-calls,,,reserved by another contributor (#112) or matched upstream since
 func_01F084C8,matched/reserved_by_others/func_01F084C8.c,net/01F084C8,224,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01F097B0,matched/reserved_by_others/func_01F097B0.c,net/01F097B0,136,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_01F09840,matched/reserved_by_others/func_01F09840.c,net/01F09840,292,@ee296 -Os -G0 -mno-split-addresses -fno-optimize-sibling-calls,,,reserved by another contributor (#112) or matched upstream since
 func_01F0AAC8,matched/reserved_by_others/func_01F0AAC8.c,net/01F0AAC8,416,@ee296 -Os -G0 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_01F0BDDC,matched/reserved_by_others/func_01F0BDDC.c,net/01F0BDDC,252,"@ee296 -O2 -G0 -fno-gcse -mno-split-addresses -Wa,-mips4",,,reserved by another contributor (#112) or matched upstream since
 func_L00_004EEF60,matched/reserved_by_others/func_L00_004EEF60.c,Level 00: Multiplayer Menu,200,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004EF750,matched/reserved_by_others/func_L00_004EF750.c,Level 00: Multiplayer Menu,452,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_L00_004EF918,matched/reserved_by_others/func_L00_004EF918.c,Level 00: Multiplayer Menu,760,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
@@ -696,6 +695,7 @@ func_L01_00453320,matched/reserved_by_others/func_L01_00453320.c,Shared level co
 func_L01_00454EE0,matched/reserved_by_others/func_L01_00454EE0.c,Level 01: Dreadzone Station (and 21),300,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_00456BC0,matched/reserved_by_others/func_L01_00456BC0.c,Level 01: Dreadzone Station (and 21),328,-ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_L01_004570B0,matched/reserved_by_others/func_L01_004570B0.c,Shared level code,136,,,,reserved by another contributor (#112) or matched upstream since
+func_L01_004571E8,matched/reserved_by_others/func_L01_004571E8.c,Shared level code,116,@ee29 -O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_L01_0045B378,matched/reserved_by_others/func_L01_0045B378.c,Shared level code,36,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_0045BA88,matched/reserved_by_others/func_L01_0045BA88.c,Shared level code,168,,,,reserved by another contributor (#112) or matched upstream since
 func_L01_00462CC8,matched/reserved_by_others/func_L01_00462CC8.c,Level 01: Dreadzone Station (and 21),168,,,,reserved by another contributor (#112) or matched upstream since
