@@ -64,7 +64,7 @@ func_0012ABD0,matched/reserved_by_others/func_0012ABD0.c,core/0012ABD0,948,@ee29
 func_0012B020,matched/reserved_by_others/func_0012B020.c,core/0012B020,68,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012CBE0,matched/reserved_by_others/func_0012CBE0.c,libm/w_drem,28,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_0012D470,matched/reserved_by_others/func_0012D470.c,core/0012D470,24,"-O2 -G8 -Wa,-mcpu=r5900",,,reserved by another contributor (#112) or matched upstream since
-func_0012D4E8,matched/reserved_by_others/func_0012D4E8.c,main/core.text/0012xxxx,64,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012D4E8,matched/reserved_by_others/func_0012D4E8.c,main/core.text/0012xxxx,4,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012DE28,matched/reserved_by_others/func_0012DE28.c,core/0012DE28,400,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012E3F0,matched/reserved_by_others/func_0012E3F0.c,core/0012E3F0,112,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012E5A0,matched/reserved_by_others/func_0012E5A0.c,core/0012E5A0,172,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
