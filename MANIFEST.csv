@@ -1,31 +1,16 @@
 function,file,unit,size_bytes,cflags,uya_rac3_twin,needs_ps2eeas_nops_patch,status
-func_001270C0,matched/func_001270C0.c,main/core.text/0012xxxx,164,@ee29 -O2 -G0,,,ours
-func_00128250,matched/func_00128250.c,main/core.text/0012xxxx,188,@ee29 @eeas -O2 -G0,func_001204C0,,ours
-func_0012E3F0,matched/func_0012E3F0.c,main/core.text/0012xxxx,112,@ee29 -O2 -G0,,,ours
-func_0012E6D0,matched/func_0012E6D0.c,main/core.text/0012xxxx,244,@ee29 -O2 -G0,,,ours
-func_0012E918,matched/func_0012E918.c,main/core.text/0012xxxx,92,@ee29 -O2 -G0,,,ours
-func_00137178,matched/func_00137178.c,main/core.text/0013xxxx,84,@ee29 @eeas -O2 -G0,,,ours
-func_00137DD0,matched/func_00137DD0.c,main/core.text/0013xxxx,480,@ee29 @eeas -O2 -G0,,,ours
-func_00138048,matched/func_00138048.c,main/core.text/0013xxxx,184,@ee29 -O2 -G0,func_0012BC98,,ours
 func_00138FEC,matched/func_00138FEC.c,main/core.text/0013xxxx,324,@ee29 -O2 -G0,,,ours
-func_00139E28,matched/func_00139E28.c,main/core.text/0013xxxx,152,@ee29 -O2 -G0,,,ours
-func_00141D58,matched/func_00141D58.c,main/core.text/0014xxxx,368,@ee29 @eeas -O2 -G0,,,ours
-func_00141EC8,matched/func_00141EC8.c,main/core.text/0014xxxx,452,@ee29 @eeas -O2 -G0,,,ours
-func_00143290,matched/func_00143290.c,main/core.text/0014xxxx,1240,@ee29 @eeas -O2 -G0,func_00136D50,,ours
-func_00155070,matched/func_00155070.c,main/core.text/0015xxxx,132,@ee296 @eeas -O2 -G0,,,ours
 func_00159980,matched/func_00159980.c,main/core.text/0015xxxx,4,-O2 -G8,,,ours
 func_00489C88,matched/func_00489C88.c,main/.text/0048xxxx,4,-O2 -G8,,,ours
 func_004CD6DC,matched/func_004CD6DC.c,,,-O2 -G8,,,ours
 func_004D5BD0,matched/func_004D5BD0.c,,,-O2 -G8,,,ours
-func_004E7708,matched/func_004E7708.c,main/.text/004Exxxx,296,,,,ours
-func_004F2268,matched/func_004F2268.c,main/.text/004Fxxxx,88,,,,ours
-func_L00_005543D8,matched/func_L00_005543D8.c,Level 00: Multiplayer Menu,168,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
+func_L00_005543D8,matched/func_L00_005543D8.c,Level 00: Multiplayer Menu,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0060E440,matched/func_L00_0060E440.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division -mvu0-use-vf0-vf2,,,ours
 func_L00_00615D50,matched/func_L00_00615D50.c,Shared level code,4,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours; defines rac3 helpers in-file (cvtws/cvtsw/fabs/vec_add) - move them to include/vu0.h
 func_L00_0068F9B8,matched/func_L00_0068F9B8.c,Shared level code,76,,,,ours
 func_L00_006E8D70,matched/func_L00_006E8D70.c,Shared level code,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L00_0072BD18,matched/func_L00_0072BD18.c,Level 00: Multiplayer Menu,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
-func_L00_00768EE0,matched/func_L00_00768EE0.c,Level 00: Multiplayer Menu,36,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
+func_L00_00768EE0,matched/func_L00_00768EE0.c,Level 00: Multiplayer Menu,4,-O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L01_0041BF08,matched/func_L01_0041BF08.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,ours
 func_L01_00627610,matched/func_L01_00627610.c,Shared level code,124,,,,ours
 func_L01_006AEA28,matched/func_L01_006AEA28.c,Shared level code,56,,,,ours
@@ -61,47 +46,56 @@ func_L00_007321E0,matched/needs_review/func_L00_007321E0.c,Level 00: Multiplayer
 func_L01_00464E80,matched/needs_review/func_L01_00464E80.c,,,-mvu0-use-vf0-vf2 -O2 -G8 -fopt-stack -mno-check-zero-division,,,"edge-word/padding match, needs a build check"
 func_0011D6F0,matched/reserved_by_others/func_0011D6F0.c,libm/er_gamma,28,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_00127030,matched/reserved_by_others/func_00127030.c,core/00127030,144,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_001270C0,matched/reserved_by_others/func_001270C0.c,core/001270C0,164,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127298,matched/reserved_by_others/func_00127298.c,core/00127298,172,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127390,matched/reserved_by_others/func_00127390.c,core/00127390,164,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127438,matched/reserved_by_others/func_00127438.c,core/00127438,124,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001274C0,matched/reserved_by_others/func_001274C0.c,core/001274C0,164,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127568,matched/reserved_by_others/func_00127568.c,core/00127568,124,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00127600,matched/reserved_by_others/func_00127600.c,main/core.text/0012xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00127668,matched/reserved_by_others/func_00127668.c,main/core.text/0012xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_001276D0,matched/reserved_by_others/func_001276D0.c,main/core.text/0012xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00127738,matched/reserved_by_others/func_00127738.c,main/core.text/0012xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00127600,matched/reserved_by_others/func_00127600.c,core/00127600,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00127668,matched/reserved_by_others/func_00127668.c,core/00127668,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_001276D0,matched/reserved_by_others/func_001276D0.c,core/001276D0,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00127738,matched/reserved_by_others/func_00127738.c,core/00127738,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127A08,matched/reserved_by_others/func_00127A08.c,core/00127A08,200,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127AD0,matched/reserved_by_others/func_00127AD0.c,core/00127AD0,376,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00127C48,matched/reserved_by_others/func_00127C48.c,core/00127C48,40,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
-func_00127E70,matched/reserved_by_others/func_00127E70.c,main/core.text/0012xxxx,404,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00128008,matched/reserved_by_others/func_00128008.c,main/core.text/0012xxxx,372,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00127E70,matched/reserved_by_others/func_00127E70.c,core/00127E70,404,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00128008,matched/reserved_by_others/func_00128008.c,core/00128008,372,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00128250,matched/reserved_by_others/func_00128250.c,core/00128250,188,@ee29 @eeas -O2 -G0,func_001204C0,,reserved by another contributor (#112) or matched upstream since
 func_00128310,matched/reserved_by_others/func_00128310.c,core/00128310,56,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00128430,matched/reserved_by_others/func_00128430.c,core/00128430,144,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001284C0,matched/reserved_by_others/func_001284C0.c,core/001284C0,472,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00129918,matched/reserved_by_others/func_00129918.c,main/core.text/0012xxxx,120,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
+func_00129918,matched/reserved_by_others/func_00129918.c,core/00129918,120,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_00129D90,matched/reserved_by_others/func_00129D90.c,core/00129D90,412,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_0012A090,matched/reserved_by_others/func_0012A090.c,main/core.text/0012xxxx,204,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_0012ABD0,matched/reserved_by_others/func_0012ABD0.c,main/core.text/0012xxxx,948,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_0012B020,matched/reserved_by_others/func_0012B020.c,main/core.text/0012xxxx,68,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012A090,matched/reserved_by_others/func_0012A090.c,core/0012A090,204,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012ABD0,matched/reserved_by_others/func_0012ABD0.c,core/0012ABD0,948,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012B020,matched/reserved_by_others/func_0012B020.c,core/0012B020,68,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012CBE0,matched/reserved_by_others/func_0012CBE0.c,libm/w_drem,28,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_0012D470,matched/reserved_by_others/func_0012D470.c,core/0012D470,24,"-O2 -G8 -Wa,-mcpu=r5900",,,reserved by another contributor (#112) or matched upstream since
 func_0012D4E8,matched/reserved_by_others/func_0012D4E8.c,main/core.text/0012xxxx,64,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0012DE28,matched/reserved_by_others/func_0012DE28.c,core/0012DE28,400,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_0012E5A0,matched/reserved_by_others/func_0012E5A0.c,main/core.text/0012xxxx,172,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012E3F0,matched/reserved_by_others/func_0012E3F0.c,core/0012E3F0,112,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012E5A0,matched/reserved_by_others/func_0012E5A0.c,core/0012E5A0,172,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012E6D0,matched/reserved_by_others/func_0012E6D0.c,core/0012E6D0,244,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0012E918,matched/reserved_by_others/func_0012E918.c,core/0012E918,92,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00131A08,matched/reserved_by_others/func_00131A08.c,core/00131A08,136,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_00131A90,matched/reserved_by_others/func_00131A90.c,core/00131A90,1008,@ee29-01 -O2 -G2,,,reserved by another contributor (#112) or matched upstream since
-func_00136DA8,matched/reserved_by_others/func_00136DA8.c,main/core.text/0013xxxx,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00136DA8,matched/reserved_by_others/func_00136DA8.c,core/00136DA8,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00137058,matched/reserved_by_others/func_00137058.c,core/00137058,160,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00137178,matched/reserved_by_others/func_00137178.c,core/00137178,84,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00137DD0,matched/reserved_by_others/func_00137DD0.c,core/00137DD0,480,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00138048,matched/reserved_by_others/func_00138048.c,core/00138048,184,@ee29 -O2 -G0,func_0012BC98,,reserved by another contributor (#112) or matched upstream since
 func_001381B4,matched/reserved_by_others/func_001381B4.c,main/core.text/0013xxxx,212,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013834C,matched/reserved_by_others/func_0013834C.c,main/core.text/0013xxxx,404,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00138AA0,matched/reserved_by_others/func_00138AA0.c,core/00138AA0,484,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00138C84,matched/reserved_by_others/func_00138C84.c,main/core.text/0013xxxx,236,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00139BC0,matched/reserved_by_others/func_00139BC0.c,core/00139BC0,472,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00139E28,matched/reserved_by_others/func_00139E28.c,core/00139E28,152,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00139EC0,matched/reserved_by_others/func_00139EC0.c,main/core.text/0013xxxx,4,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013AB98,matched/reserved_by_others/func_0013AB98.c,core/0013AB98,204,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013AD98,matched/reserved_by_others/func_0013AD98.c,core/0013AD98,204,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013B1CC,matched/reserved_by_others/func_0013B1CC.c,main/core.text/0013xxxx,336,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_0013B320,matched/reserved_by_others/func_0013B320.c,main/core.text/0013xxxx,72,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_0013B320,matched/reserved_by_others/func_0013B320.c,core/0013B320,72,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013B368,matched/reserved_by_others/func_0013B368.c,core/0013B368,244,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013B628,matched/reserved_by_others/func_0013B628.c,core/0013B628,484,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_0013BC28,matched/reserved_by_others/func_0013BC28.c,main/core.text/0013xxxx,4,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
@@ -116,9 +110,12 @@ func_00140D30,matched/reserved_by_others/func_00140D30.c,core/00140D30,484,@ee29
 func_00141108,matched/reserved_by_others/func_00141108.c,core/00141108,52,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001412A8,matched/reserved_by_others/func_001412A8.c,core/001412A8,80,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00141820,matched/reserved_by_others/func_00141820.c,core/00141820,200,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00141D58,matched/reserved_by_others/func_00141D58.c,core/00141D58,368,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00141EC8,matched/reserved_by_others/func_00141EC8.c,core/00141EC8,452,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00142090,matched/reserved_by_others/func_00142090.c,core/00142090,176,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_001430D0,matched/reserved_by_others/func_001430D0.c,main/core.text/0014xxxx,448,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
-func_00146390,matched/reserved_by_others/func_00146390.c,main/core.text/0014xxxx,304,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_001430D0,matched/reserved_by_others/func_001430D0.c,core/001430D0,448,@ee29 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
+func_00143290,matched/reserved_by_others/func_00143290.c,core/00143290,1240,@ee29 @eeas -O2 -G0,func_00136D50,,reserved by another contributor (#112) or matched upstream since
+func_00146390,matched/reserved_by_others/func_00146390.c,core/00146390,304,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00146570,matched/reserved_by_others/func_00146570.c,core/00146570,200,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001469F8,matched/reserved_by_others/func_001469F8.c,core/001469F8,104,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_001476A0,matched/reserved_by_others/func_001476A0.c,core/001476A0,104,"-O2 -G0 -Wa,-mcpu=r5900",,yes,reserved by another contributor (#112) or matched upstream since
@@ -134,12 +131,13 @@ func_0014CBD0,matched/reserved_by_others/func_0014CBD0.c,core/0014CBD0,208,@divp
 func_0014EAA0,matched/reserved_by_others/func_0014EAA0.c,core/0014EAA0,140,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_0014F278,matched/reserved_by_others/func_0014F278.c,core/0014F278,252,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_001505B0,matched/reserved_by_others/func_001505B0.c,core/001505B0,140,@divpad,,,reserved by another contributor (#112) or matched upstream since
+func_00155070,matched/reserved_by_others/func_00155070.c,core/00155070,76,@ee296 @eeas -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00155A98,matched/reserved_by_others/func_00155A98.c,core/00155A98,72,@ee29 -O2 -G0,,,reserved by another contributor (#112) or matched upstream since
 func_00157B30,matched/reserved_by_others/func_00157B30.c,core/00157B30,292,,,,reserved by another contributor (#112) or matched upstream since
 func_00157F98,matched/reserved_by_others/func_00157F98.c,core/00157F98,496,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_001582A8,matched/reserved_by_others/func_001582A8.c,core/001582A8,340,,,,reserved by another contributor (#112) or matched upstream since
 func_001593C8,matched/reserved_by_others/func_001593C8.c,core/001593C8,188,,,,reserved by another contributor (#112) or matched upstream since
-func_00159570,matched/reserved_by_others/func_00159570.c,main/core.text/0015xxxx,56,-O2 -G8 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
+func_00159570,matched/reserved_by_others/func_00159570.c,core/00159570,56,-O2 -G8 -mno-split-addresses,,,reserved by another contributor (#112) or matched upstream since
 func_001599A8,matched/reserved_by_others/func_001599A8.c,core/001599A8,76,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_0015D818,matched/reserved_by_others/func_0015D818.c,core/0015D818,500,,,,reserved by another contributor (#112) or matched upstream since
 func_001629A0,matched/reserved_by_others/func_001629A0.c,core/001629A0,688,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
@@ -262,6 +260,7 @@ func_004E25E8,matched/reserved_by_others/func_004E25E8.c,game/004E25E8,772,,,,re
 func_004E2B40,matched/reserved_by_others/func_004E2B40.c,game/004E2B40,328,@divpad,,,reserved by another contributor (#112) or matched upstream since
 func_004E2C88,matched/reserved_by_others/func_004E2C88.c,game/004E2C88,148,@divpad -ffast-math,,,reserved by another contributor (#112) or matched upstream since
 func_004E7450,matched/reserved_by_others/func_004E7450.c,game/004E7450,204,,,,reserved by another contributor (#112) or matched upstream since
+func_004E7708,matched/reserved_by_others/func_004E7708.c,game/004E7708,296,,,,reserved by another contributor (#112) or matched upstream since
 func_004E80F8,matched/reserved_by_others/func_004E80F8.c,game/004E80F8,112,,,,reserved by another contributor (#112) or matched upstream since
 func_004EE248,matched/reserved_by_others/func_004EE248.c,game/004EE248,288,-O2 -G8,,,reserved by another contributor (#112) or matched upstream since
 func_004EF430,matched/reserved_by_others/func_004EF430.c,game/004EF430,472,,,,reserved by another contributor (#112) or matched upstream since
@@ -270,6 +269,7 @@ func_004F05C0,matched/reserved_by_others/func_004F05C0.c,game/004F05C0,60,,,,res
 func_004F0600,matched/reserved_by_others/func_004F0600.c,game/004F0600,76,,,,reserved by another contributor (#112) or matched upstream since
 func_004F1010,matched/reserved_by_others/func_004F1010.c,game/004F1010,488,,,,reserved by another contributor (#112) or matched upstream since
 func_004F1718,matched/reserved_by_others/func_004F1718.c,game/004F1718,304,,,,reserved by another contributor (#112) or matched upstream since
+func_004F2268,matched/reserved_by_others/func_004F2268.c,game/004F2268,88,,,,reserved by another contributor (#112) or matched upstream since
 func_004F3608,matched/reserved_by_others/func_004F3608.c,game/004F3608,500,,,,reserved by another contributor (#112) or matched upstream since
 func_004F3B78,matched/reserved_by_others/func_004F3B78.c,game/004F3B78,556,-O2 -G8 -Wuninitialized,,,reserved by another contributor (#112) or matched upstream since
 func_004F47A0,matched/reserved_by_others/func_004F47A0.c,game/004F47A0,276,,,,reserved by another contributor (#112) or matched upstream since
